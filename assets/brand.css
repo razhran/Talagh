@@ -1,0 +1,28 @@
+/* Talagh v13 — visual identity layer. No learning engine or database mutations. */
+:root[data-accent="purple"] { --native-primary:#6a35f6; --native-soft:#f0ebff; --native-ink:#21133d; }
+:root[data-theme="dark"][data-accent="purple"] { --native-soft:#30234f; --native-ink:#f9f8ff; }
+.mobile-brand b,.brand-text>span { color:#6a35f6; }
+.mobile-logo,.brand-logo,.profile-banner img {object-fit:cover;box-shadow:0 5px 20px #6a35f62b;}
+.mission-card {background:linear-gradient(125deg,#6430e6,#4220ae 60%,#25125f);isolation:isolate;}
+.mission-card::after {content:"";position:absolute;z-index:-1;inset:0;background:url('brand/pattern-waves.png') center 48% / cover no-repeat;opacity:.12;pointer-events:none;}
+.mission-ring {background:conic-gradient(#4fe3c0 var(--progress),#ffffff35 var(--progress));}
+.brand-splash {isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 82% 28%,#40127e 0%,transparent 55%),linear-gradient(155deg,#09081d,#180c41 54%,#240c67);color:#fff;}
+.brand-splash .splash-pattern {position:absolute;z-index:-3;inset:-4%;background:url('brand/pattern-waves.png') center / cover no-repeat;opacity:.28;transform:scale(1.08);animation:talagh-pattern-enter 3s ease-out both;}
+.brand-splash .splash-halo {position:absolute;z-index:-2;width:75vw;height:75vw;max-width:480px;max-height:480px;top:18%;left:50%;transform:translateX(-50%);background:radial-gradient(circle,#854aff48,transparent 65%);filter:blur(24px);animation:talagh-halo 3s ease-in-out infinite alternate;}
+.brand-splash .splash-ribbon {position:absolute;z-index:-1;left:-30%;width:165%;height:30%;bottom:-8%;border-radius:50% 80% 0 0 / 65% 65% 0 0;transform:rotate(-13deg);background:linear-gradient(15deg,transparent 17%,#4f23b9b0 47%,#8550ff9c 74%,#9d80ff42);filter:drop-shadow(0 -3px 12px #bd9aff55);animation:talagh-wave 3.7s ease-in-out infinite alternate;pointer-events:none;}
+.brand-splash .splash-ribbon-two {bottom:-19%;left:-24%;height:30%;transform:rotate(15deg);background:linear-gradient(30deg,transparent 24%,#31227ecf 46%,#4fe3c0b0 68%,#bba1ff8c);animation-delay:-1.4s;animation-duration:4.4s;opacity:.8;}
+.brand-splash .brand-splash-content {position:relative;z-index:2;gap:4px;animation:talagh-content-appear .8s cubic-bezier(.2,.7,.2,1) both;transform:translateY(-7%);}
+.brand-splash .brand-splash-content img {width:clamp(140px,42vw,205px);height:clamp(140px,42vw,205px);object-fit:contain;border-radius:0;box-shadow:none;filter:drop-shadow(0 16px 22px #874dff66);animation:talagh-mark-float 3.5s ease-in-out infinite alternate;}
+.brand-splash .brand-splash-content h1 {font-family:inherit;font-size:clamp(44px,12vw,67px);font-weight:800;letter-spacing:-2.8px;margin:4px 0 0;color:#f8f6ff;line-height:1.05;}
+.brand-splash .splash-arabic {font-size:clamp(28px,7vw,39px);font-weight:800;line-height:1.35;color:#ece5ff;}
+.brand-splash .brand-splash-content p {font-weight:700;letter-spacing:2.6px;font-size:clamp(8px,2.4vw,11px);color:#e3d9ff;margin-top:34px;}
+.brand-splash .brand-splash-content p b {color:#4fe3c0;font-weight:700;margin:0 7px;}
+.brand-splash>button {z-index:3;color:#e6dcff;border:1px solid #cab0ff3d;border-radius:999px;padding:11px 20px;background:#15092c55;bottom:calc(20px + env(safe-area-inset-bottom));font-size:12px;}
+.brand-splash.splash-leaving {transition:opacity .4s ease, visibility .4s ease;}
+@keyframes talagh-content-appear {from{opacity:0;transform:translateY(5%) scale(.95);filter:blur(8px)}to{opacity:1;transform:translateY(-7%) scale(1);filter:blur(0)}}
+@keyframes talagh-mark-float {from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+@keyframes talagh-wave {from{translate:-3% 2%;scale:1 .98}to{translate:3% -2%;scale:1.06 1.08}}
+@keyframes talagh-halo {from{opacity:.4}to{opacity:1}}
+@keyframes talagh-pattern-enter {from{opacity:0;transform:scale(1.17)}to{opacity:.28;transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce) {.brand-splash *, .brand-splash *::before,.brand-splash *::after {animation:none!important;transition:none!important;}}
+html[data-motion="off"] .brand-splash *, html[data-motion="off"] .brand-splash *::before, html[data-motion="off"] .brand-splash *::after {animation:none!important;transition:none!important;}
