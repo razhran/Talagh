@@ -127,8 +127,44 @@ body{background:var(--bg)}
 .quick-review-score{font-size:54px;line-height:1.3;font-weight:850;color:var(--native-primary)}.quick-review-score span{font-size:22px;color:var(--muted)}.quick-review-misses{margin-top:14px;padding:20px!important}.quick-review-misses .daily-row{display:flex;justify-content:space-between;gap:12px}.quick-review-misses .daily-row small{color:var(--muted)}.quick-review-result-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.quick-review-result-actions .btn{flex:1;justify-content:center}
 @media(max-width:390px){.quick-review-home{gap:8px;padding:12px}.quick-review-home .btn{padding:8px}.quick-review-callout{flex-wrap:wrap}.quick-review-callout>.btn{width:100%;justify-content:center}}
 
-/* v15: weekly streak skip allowance */
-.weekly-streak-home{margin:14px 0}
-.weekly-streak-home .btn{white-space:nowrap;font-size:11px;padding:10px 12px}
-.weekly-streak-home .tag{flex-shrink:0}
+/* v16: streak details and in-lesson weekly skip */
+.streak-bubble{appearance:none;padding:0;cursor:pointer;font:inherit}
+.streak-bubble:focus-visible{outline:2px solid var(--native-primary);outline-offset:3px}
+.lesson-skip-panel{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:17px 0 0;padding:14px 15px;background:var(--panel);border:1px solid var(--border);border-radius:18px}
+.lesson-skip-panel>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lesson-skip-panel strong{font-size:12px;color:var(--text)}
+.lesson-skip-panel small{font-size:10px;line-height:1.55;color:var(--muted)}
+.lesson-skip-panel .tag{flex-shrink:0}
+.lesson-skip-btn{flex-shrink:0;white-space:nowrap;font-size:11px;padding:10px 13px}
+.lesson-skip-panel.is-unavailable{opacity:.8}
+.streak-covered-panel{text-align:center;max-width:440px;margin:0 auto}
+.streak-covered-panel .recall-icon{margin:0 auto 15px}
+.streak-covered-panel h2{font-size:20px;margin:8px 0}
+.streak-covered-panel p{font-size:12px;line-height:1.7}
+.streak-details .streak-detail-hero{display:flex;align-items:center;gap:15px;padding:18px;margin:18px 0;background:var(--native-soft);border-radius:19px}
+.streak-detail-hero>span{display:grid;place-items:center;width:54px;height:54px;border-radius:17px;background:var(--panel);color:#ed9a39;font-size:25px}
+.streak-detail-hero strong{font-size:31px;line-height:1.1;color:var(--text)}
+.streak-detail-hero strong small{font-size:14px;font-weight:650}
+.streak-detail-hero p{margin:4px 0 0;font-size:11px;color:var(--muted)}
+.streak-detail-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.streak-detail-stats>div{display:flex;flex-direction:column;gap:5px;padding:13px 8px;text-align:center;background:var(--panel-2);border:1px solid var(--border);border-radius:15px;min-width:0}
+.streak-detail-stats strong{font-size:20px;color:var(--native-primary)}
+.streak-detail-stats small{font-size:9px;line-height:1.35;color:var(--muted)}
+.streak-detail-section{margin-top:22px}
+.streak-detail-section .section-head{margin-bottom:12px}
+.streak-detail-section h3{font-size:14px;margin:0}
+.streak-week-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.streak-week-day{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0;padding:9px 2px 8px;border:1px solid var(--border);border-radius:12px;background:var(--panel-2)}
+.streak-week-day small{font-size:9px;color:var(--muted)}
+.streak-week-day strong{font-size:12px;color:var(--text)}
+.streak-week-day>span{font-size:12px;color:var(--muted);height:14px}
+.streak-week-day em{font-size:8px;font-style:normal;color:var(--muted);white-space:nowrap}
+.streak-week-day.done{background:var(--native-soft);border-color:color-mix(in srgb,var(--native-primary) 35%,var(--border))}
+.streak-week-day.done>span{color:var(--native-primary)}
+.streak-week-day.skip{border-style:dashed;border-color:var(--native-primary)}
+.streak-week-day.skip>span{color:var(--native-primary)}
+.streak-week-day.today{border-color:var(--native-primary)}
+.streak-week-day.missed>span{color:#d66a6a}
+.streak-detail-note{margin:16px 0 0;padding:13px;border-radius:13px;background:var(--panel-2);font-size:10px;line-height:1.7;color:var(--muted)}
 .heat-skip{background:var(--native-soft);color:var(--native-primary);border:1px dashed var(--native-primary)}
+@media(max-width:380px){.lesson-skip-panel{padding:12px;gap:8px}.lesson-skip-btn{padding:9px;font-size:10px}.streak-week-grid{gap:3px}.streak-week-day em{font-size:7px}}
