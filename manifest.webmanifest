@@ -1,24 +1,30 @@
 {
-  "name": "Talagh — طلاقة | Advanced English",
+  "name": "Talagh — طلاقة | Learn. Express. Be Fluent.",
   "short_name": "Talagh",
-  "description": "Daily B2+–C1 vocabulary practice for advanced everyday English and engineering.",
+  "description": "Build real-world English fluency through daily vocabulary, expressive language, and spaced recall.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7f8fc",
-  "theme_color": "#6254e8",
+  "background_color": "#0B0A1F",
+  "theme_color": "#0B0A1F",
   "icons": [
     {
-      "src": "assets/talagh-apple-touch.png",
-      "sizes": "180x180",
+      "src": "assets/brand/icon-192.png",
+      "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/Talagh.png",
+      "src": "assets/brand/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
