@@ -26,3 +26,17 @@
 @keyframes talagh-pattern-enter {from{opacity:0;transform:scale(1.17)}to{opacity:.28;transform:scale(1.08)}}
 @media (prefers-reduced-motion:reduce) {.brand-splash *, .brand-splash *::before,.brand-splash *::after {animation:none!important;transition:none!important;}}
 html[data-motion="off"] .brand-splash *, html[data-motion="off"] .brand-splash *::before, html[data-motion="off"] .brand-splash *::after {animation:none!important;transition:none!important;}
+
+/* v14 — iOS PWA safe-area / status-bar alignment.
+   native.css intentionally uses a 76px compact header, but its shorthand
+   overwrote the earlier safe-area padding from talagh.css. */
+html, body { background-color: var(--bg); }
+@media (max-width: 900px) {
+  .topbar {
+    /* Keep the same visible 76px header below the system status bar. */
+    height: calc(76px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) 22px 0;
+    box-sizing: border-box;
+    background-color: var(--bg);
+  }
+}
