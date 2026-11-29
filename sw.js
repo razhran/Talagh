@@ -1,5 +1,5 @@
-// Talagh service worker v11: prefer fresh source files to prevent stale app.js errors.
-const CACHE = 'talagh-v11';
+// Talagh service worker v12: prefer fresh source files to prevent stale app.js errors.
+const CACHE = 'talagh-v12';
 const STATIC = ['./', './index.html', './assets/style.css', './assets/talagh.css', './assets/native.css', './assets/icon.svg', './assets/Talagh.png', './assets/talagh-apple-touch.png', './js/app.js', './js/db.js', './js/engine.js', './data/words.json', './manifest.webmanifest'];
 self.addEventListener('install', event => event.waitUntil(
   caches.open(CACHE).then(cache => cache.addAll(STATIC)).then(() => self.skipWaiting())
