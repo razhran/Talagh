@@ -44,16 +44,41 @@ export function weeklyStreakSkipBalance(days,day=dateKey()){
 }
 export function canUseWeeklyStreakSkip(days,day=dateKey()){
  const current=days.find(d=>d.id===day);
- if(current?.completed||current?.streakSkipped||weeklyStreakSkipBalance(days,day)<=0)return false;
- const weekday=new Date(`${day}T12:00:00`).getDay();
- const remainingDays=6-weekday;
- // Keep at least four possible lesson days in the current Sunday-Saturday week.
- return weeklyLessonCount(days,day)+remainingDays>=4;
+ return !current?.completed&&!current?.streakSkipped&&weeklyStreakSkipBalance(days,day)>0;
 }
+// Protect every missed day automatically, consuming credits from the week
+// in which that day occurred. An unprotected miss still breaks the current
+// streak, but later weeks receive their own fresh allowance as usual.
+export function automaticStreakSkipDays(days,today=dateKey()){
+ const past=days.filter(d=>d.id<today).sort((a,b)=>a.id.localeCompare(b.id));
+ if(!past.length)return [];
+ let cursor=past[0].id;
+ const byId=new Map(days.map(d=>[d.id,d]));
+ const updates=[];
+ while(cursor<today){
+  const existing=byId.get(cursor);
+  if(existing?.completed||existing?.streakSkipped){cursor=shiftDate(cursor,1);continue;}
+  if(weeklyStreakSkipBalance([...days,...updates],cursor)>0){
+   const updated=existing
+    ? {...existing,streakSkipped:true,autoStreakSkipped:true}
+    : {id:cursor,completed:false,plan:[],streakSkipped:true,autoStreakSkipped:true};
+   updates.push(updated);byId.set(cursor,updated);
+  }
+  cursor=shiftDate(cursor,1);
+ }
+ return updates;
+}
+// Protected skip days bridge a streak but never add to its numeric count.
 export function consecutiveDays(days,today=dateKey()){
- const done=new Set(days.filter(d=>d.completed||d.streakSkipped).map(d=>d.id));
- let cursor=done.has(today)?today:shiftDate(today,-1),count=0;
- while(done.has(cursor)){count++;cursor=shiftDate(cursor,-1);}
+ const byId=new Map(days.map(d=>[d.id,d]));
+ const current=byId.get(today);
+ let cursor=current?.completed||current?.streakSkipped?today:shiftDate(today,-1),count=0;
+ while(true){
+  const day=byId.get(cursor);
+  if(!day||(!day.completed&&!day.streakSkipped))break;
+  if(day.completed)count++;
+  cursor=shiftDate(cursor,-1);
+ }
  return count;
 }
 
