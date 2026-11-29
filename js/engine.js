@@ -23,7 +23,39 @@ export function scheduledDue(progress,day,excluded=[],validIds=null){
  return Object.values(progress).filter(p=>p&&typeof p.id==='string'&&p.dueDate&&p.dueDate<=day&&!skip.has(p.id)&&(!valid||valid.has(p.id))).sort((a,b)=>a.dueDate.localeCompare(b.dueDate)||a.id.localeCompare(b.id));
 }
 export function updateProgress(prev,day,score,mode){const p={id:prev?.id||'',stage:prev?.stage||0,weak:prev?.weak||false,totalCorrect:prev?.totalCorrect||0,totalWrong:prev?.totalWrong||0,mistakes:prev?.mistakes||0,lastSeen:day,dueDate:shiftDate(day,1),history:[...(prev?.history||[])]};p.totalCorrect+=score.correct;p.totalWrong+=score.mistakes;p.mistakes+=score.mistakes;const weak=score.mistakes>=2||((mode==='learn')&&prev?.weak&&score.mistakes>0);if(weak){p.weak=true;p.stage=0;p.dueDate=shiftDate(day,1);}else if(score.mistakes===0&&score.total>=2){p.stage=Math.min(p.stage+1,REVIEW_INTERVALS.length-1);p.weak=false;p.dueDate=shiftDate(day,REVIEW_INTERVALS[p.stage]);}else{p.dueDate=shiftDate(day,1);if(prev?.weak)p.weak=true;}p.history=p.history.slice(-59);p.history.push({day,mode,correct:score.correct,wrong:score.mistakes});return p;}
-export function consecutiveDays(days,today=dateKey()){const done=new Set(days.filter(d=>d.completed).map(d=>d.id));let cursor=done.has(today)?today:shiftDate(today,-1),count=0;while(done.has(cursor)){count++;cursor=shiftDate(cursor,-1);}return count;}
+export const WEEKLY_STREAK_SKIP_LIMIT=3;
+// The weekly allowance follows the Saudi calendar week (Sunday-Saturday).
+export function weekStart(day=dateKey()){
+ const weekday=new Date(`${day}T12:00:00`).getDay();
+ return shiftDate(day,-weekday);
+}
+function daysInWeek(days,day=dateKey()){
+ const start=weekStart(day),end=shiftDate(start,6);
+ return days.filter(d=>d.id>=start&&d.id<=end);
+}
+export function weeklyLessonCount(days,day=dateKey()){
+ return daysInWeek(days,day).filter(d=>d.completed).length;
+}
+export function weeklyStreakSkipsUsed(days,day=dateKey()){
+ return daysInWeek(days,day).filter(d=>d.streakSkipped).length;
+}
+export function weeklyStreakSkipBalance(days,day=dateKey()){
+ return Math.max(0,WEEKLY_STREAK_SKIP_LIMIT-weeklyStreakSkipsUsed(days,day));
+}
+export function canUseWeeklyStreakSkip(days,day=dateKey()){
+ const current=days.find(d=>d.id===day);
+ if(current?.completed||current?.streakSkipped||weeklyStreakSkipBalance(days,day)<=0)return false;
+ const weekday=new Date(`${day}T12:00:00`).getDay();
+ const remainingDays=6-weekday;
+ // Keep at least four possible lesson days in the current Sunday-Saturday week.
+ return weeklyLessonCount(days,day)+remainingDays>=4;
+}
+export function consecutiveDays(days,today=dateKey()){
+ const done=new Set(days.filter(d=>d.completed||d.streakSkipped).map(d=>d.id));
+ let cursor=done.has(today)?today:shiftDate(today,-1),count=0;
+ while(done.has(cursor)){count++;cursor=shiftDate(cursor,-1);}
+ return count;
+}
 
 // One question per previously learned word, with a shuffled selection of enabled formats.
 // A session never repeats a word, and does not touch SRS progress.
