@@ -37,7 +37,7 @@ export function weeklyLessonCount(days,day=dateKey()){
  return daysInWeek(days,day).filter(d=>d.completed).length;
 }
 export function weeklyStreakSkipsUsed(days,day=dateKey()){
- return daysInWeek(days,day).filter(d=>d.streakSkipped).length;
+ return daysInWeek(days,day).filter(d=>d.streakSkipped&&!d.protectedReason).length;
 }
 export function weeklyStreakSkipBalance(days,day=dateKey()){
  return Math.max(0,WEEKLY_STREAK_SKIP_LIMIT-weeklyStreakSkipsUsed(days,day));
@@ -49,7 +49,7 @@ export function canUseWeeklyStreakSkip(days,day=dateKey()){
 // Protect every missed day automatically, consuming credits from the week
 // in which that day occurred. An unprotected miss still breaks the current
 // streak, but later weeks receive their own fresh allowance as usual.
-export function automaticStreakSkipDays(days,today=dateKey()){
+export function automaticStreakSkipDays(days,today=dateKey(),policy=()=>'daily'){
  const past=days.filter(d=>d.id<today).sort((a,b)=>a.id.localeCompare(b.id));
  if(!past.length)return [];
  let cursor=past[0].id;
@@ -58,7 +58,9 @@ export function automaticStreakSkipDays(days,today=dateKey()){
  while(cursor<today){
   const existing=byId.get(cursor);
   if(existing?.completed||existing?.streakSkipped){cursor=shiftDate(cursor,1);continue;}
-  if(weeklyStreakSkipBalance([...days,...updates],cursor)>0){
+  const scheduled=policy(cursor);const kind=scheduled==='vacation'?'vacation':existing?.dayKind||scheduled;
+  if(kind==='review'||kind==='rest'||kind==='vacation'){const updated={...existing,id:cursor,plan:existing?.plan||[],completed:false,dayKind:kind,streakSkipped:true,protectedReason:kind};updates.push(updated);byId.set(cursor,updated);}
+  else if(kind==='daily'&&weeklyStreakSkipBalance([...byId.values()],cursor)>0){
    const updated=existing
     ? {...existing,streakSkipped:true,autoStreakSkipped:true}
     : {id:cursor,completed:false,plan:[],streakSkipped:true,autoStreakSkipped:true};
@@ -94,3 +96,11 @@ export function makeQuickReviewQuestions(wordIds,words,enabled=['choice','typing
   return [{id:`quick-${id}-${i}` ,wordId:id,...questionFor(word,words,type)}];
  });
 }
+
+export function learningDay(day,settings={}){
+ if((settings.vacations||[]).some(v=>day>=v.start&&day<=v.end))return 'vacation';
+ const mode=[...(settings.modeHistory||[])].reverse().find(v=>v.from<=day)?.mode||'daily';
+ if(mode!=='alternating')return 'daily';
+ const weekday=new Date(day+'T12:00:00').getDay();return weekday===6?'rest':weekday%2===0?'words':'review';
+}
+export function weeklyTarget(mode,goal){const n=mode==='alternating'?3:7;return Math.max(mode==='alternating'?6:3,Math.min(10,Math.round(Number(goal)/n)||5))*n;}
