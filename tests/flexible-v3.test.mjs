@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {learningDay,weeklyTarget,automaticStreakSkipDays,consecutiveDays,weeklyStreakSkipBalance} from '../js/engine.js';
+const settings={modeHistory:[{from:'2026-12-06',mode:'alternating'}],vacations:[{start:'2026-12-15',end:'2026-12-19'}]};
+const policy=d=>learningDay(d,settings);
+assert.deepEqual(['06','07','08','09','10','11','12'].map(d=>policy('2026-12-'+d)),['words','review','words','review','words','review','rest']);
+assert.equal(policy('2026-12-05'),'daily');assert.equal(policy('2026-12-16'),'vacation');assert.equal(policy('2026-12-20'),'words');
+assert.equal(weeklyTarget('alternating',5),18);assert.equal(weeklyTarget('alternating',35),30);assert.equal(weeklyTarget('daily',18),21);
+const days=[{id:'2026-12-06',completed:true,dayKind:'words'}];
+let updates=automaticStreakSkipDays(days,'2026-12-08',policy);assert.equal(updates.length,1);assert.equal(updates[0].protectedReason,'review');assert.equal(consecutiveDays([...days,...updates],'2026-12-08'),1);assert.equal(weeklyStreakSkipBalance(updates,'2026-12-08'),3);
+updates=automaticStreakSkipDays(days,'2026-12-09',policy);assert.equal(consecutiveDays([...days,...updates],'2026-12-09'),0);assert.ok(!updates.some(d=>d.id==='2026-12-08'));
+const before=[{id:'2026-12-14',completed:true,dayKind:'review'},{id:'2026-12-15',completed:false,dayKind:'words',plan:['a']}];updates=automaticStreakSkipDays(before,'2026-12-20',policy);assert.equal(updates.length,5);assert.equal(consecutiveDays([...before.filter(d=>d.completed),...updates],'2026-12-20'),1);
+console.log('Flexible schedule, optional reviews, vacations and streaks passed.');
