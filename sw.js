@@ -1,6 +1,6 @@
-// Talagh service worker v16: prefer fresh source files to prevent stale app.js errors.
-const CACHE = 'talagh-v16';
-const STATIC = ['./', './index.html', './assets/style.css', './assets/talagh.css', './assets/native.css', './assets/native.css?v=16', './assets/icon.svg', './assets/Talagh.png', './assets/talagh-apple-touch.png', './assets/brand.css', './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/icon-180.png', './assets/brand/symbol.png', './assets/brand/pattern-waves.png', './js/app.js', './js/app.js?v=16', './js/db.js', './js/engine.js', './data/words.json', './manifest.webmanifest'];
+// Talagh service worker v3.0: prefer fresh source files to prevent stale app.js errors.
+const CACHE = 'talagh-v3.0';
+const STATIC = ['./', './index.html', './assets/style.css', './assets/talagh.css', './assets/native.css', './assets/native.css?v=3.0', './assets/icon.svg', './assets/Talagh.png', './assets/talagh-apple-touch.png', './assets/brand.css', './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/icon-180.png', './assets/brand/symbol.png', './assets/brand/pattern-waves.png', './js/app.js', './js/app.js?v=3.0', './js/db.js', './js/engine.js', './data/words.json', './manifest.webmanifest', './manifest.webmanifest?v=3.0', './assets/style.css?v=13', './assets/talagh.css?v=13', './assets/brand.css?v=14'];
 self.addEventListener('install', event => event.waitUntil(
   caches.open(CACHE).then(cache => cache.addAll(STATIC)).then(() => self.skipWaiting())
 ));
