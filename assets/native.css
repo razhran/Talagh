@@ -174,3 +174,48 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
 :root[data-theme=light]{--bg:#f2f2f7;--panel:#fff;--border:#e5e5ea;--text:#1c1c1e;--muted:#636366}
 :root[data-theme=dark]{--bg:#000;--panel:#1c1c1e;--border:#38383a;--text:#f5f5f7;--muted:#aeaeb2}
 .native-home,.native-settings{gap:18px}.panel,.pref-group,.quick-review-home,.focus-strip,.quick-stat{box-shadow:none;border-radius:18px}.home-top h1,.settings-intro h1{letter-spacing:-1.2px}.pref-copy strong{font-size:15px}.pref-copy small{font-size:12px}.pref-select{font-size:13px;max-width:145px}.pref-row{min-height:64px}.mobile-nav{box-shadow:none}.mobile-nav .nav-item{font-size:11px}.mission-card{border-radius:24px}.home-tip{display:none}.weekly-card{padding:18px}.weekly-card h2{font-size:18px;margin:0}.weekly-card .section-head strong{font-variant-numeric:tabular-nums;color:var(--native-primary)}.week-track{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:16px;text-align:center}.week-track span{display:grid;gap:6px;justify-items:center;color:var(--muted)}.week-track b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--bg);font-size:15px}.week-track .week-done b{background:var(--native-primary);color:#fff}.week-track .week-today b{outline:2px solid var(--native-primary);outline-offset:2px}.rhythm-card{padding:25px;text-align:center}.rhythm-card .recall-icon{margin:0 auto 18px}.rhythm-card p{color:var(--muted)}.rhythm-card .btn{width:100%;margin-top:15px}.onboarding-active .mobile-nav,.onboarding-active .sidebar,.onboarding-active .topbar,.onboarding-active .footer{display:none!important}.onboarding-active #view{min-height:100dvh;display:grid;align-items:center;padding:24px 18px}.onboarding{width:100%;max-width:470px;margin:auto;padding:28px 22px;display:grid;gap:14px;border:0;text-align:left}.onboarding img{width:68px;height:68px;object-fit:contain}.onboarding h1{font-size:32px;letter-spacing:-1px;margin:0}.onboarding p{margin:0;color:var(--muted)}.onboarding input:not([type=radio]),.onboarding select{width:100%;padding:14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:17px}.intro-dots{display:flex;gap:5px}.intro-dots span{height:4px;width:30px;border-radius:8px;background:var(--border)}.intro-dots .active{background:var(--native-primary)}.intro-choice{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid var(--border);border-radius:14px;cursor:pointer}.intro-choice:has(input:checked){border-color:var(--native-primary);background:var(--native-soft)}.intro-choice input{accent-color:var(--native-primary)}.intro-choice span{display:grid;gap:5px}.intro-choice small{color:var(--muted)}.onboarding .btn{width:100%;margin-top:8px;min-height:48px}
+
+/* V4 learning flow: inherit the existing Talagh theme and navigation. */
+.lesson-overview{display:grid;gap:14px;padding:22px;border-radius:24px}
+.lesson-overview h1,.lesson-overview h2,.lesson-overview p{margin:0}
+.lesson-overview .btn,.training-card .btn{width:100%;min-height:48px}
+.lesson-list-row{min-height:56px}
+.lesson-list-row .btn{width:auto;min-height:40px;font-size:12px;white-space:nowrap}
+.training-flow{display:grid;gap:14px}
+.training-flow .quiz-top{margin:0}
+.training-steps{display:flex;gap:5px}
+.training-steps span{height:4px;border-radius:5px;flex:1;background:var(--border)}
+.training-steps span.active{background:var(--native-primary)}
+.training-card{padding:22px;display:grid;gap:16px;border-radius:24px;min-width:0}
+.training-card h1,.training-card h2,.training-card p{margin:0}
+.training-card .section-head{margin:0;align-items:center}
+.training-word{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.training-word h1{font-size:clamp(27px,7vw,40px);line-height:1.15;overflow-wrap:anywhere;letter-spacing:-.8px}
+.training-meaning{font-size:23px;color:var(--native-primary);font-weight:650;text-align:start}
+.training-prompt{font-size:23px;line-height:1.45;overflow-wrap:anywhere}
+.letter-pattern{font-size:clamp(22px,5.5vw,32px);letter-spacing:1px;line-height:1.5;overflow-wrap:anywhere}
+.training-card form{display:grid;gap:10px}
+.training-card input,.training-card textarea{min-height:50px;width:100%;font-size:16px;box-sizing:border-box}
+.training-card textarea{padding:14px;border-radius:14px;border:1px solid var(--border);background:var(--bg);color:var(--text);resize:vertical}
+.training-hint{background:var(--native-soft);color:var(--native-ink);padding:14px;border-radius:14px;line-height:1.5;overflow-wrap:anywhere}
+.training-card .choice-list{margin:0}
+.context-example{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;border:1px solid var(--border);border-radius:16px;padding:14px;margin:4px 0}
+.context-example p{font-size:16px;line-height:1.6;margin:0 0 6px}
+.context-example small{display:block;text-align:right;color:var(--muted);line-height:1.6;font-size:14px}
+.context-example mark{background:var(--native-soft);color:var(--native-primary);border-radius:3px;font-weight:700;padding:1px 3px}
+.audio-tap,.star-toggle{border:0;flex-shrink:0;width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:var(--native-soft);color:var(--native-primary);font-size:20px;cursor:pointer}
+.star-toggle.starred{color:#d99a17}
+.word-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.library-tools{display:grid;gap:10px}
+.library-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.library-filters select{min-width:0;flex:1;max-width:100%;font-size:13px}
+.library-filters .btn{flex:1;min-height:44px}
+.bank-word-top .star-toggle{margin-left:auto;width:40px;height:40px}
+.intro-schedule{display:grid;gap:6px;text-align:left;width:100%}
+.intro-schedule div{display:flex;justify-content:space-between;gap:12px;background:var(--native-soft);padding:12px;border-radius:10px;color:var(--native-ink)}
+.schedule-label{display:block;max-width:130px;text-align:right;font-size:12px;color:var(--muted)}
+.completion-screen{text-align:center;justify-items:center}
+.completion-screen h1{font-size:28px}
+@media(max-width:380px){.training-card,.lesson-overview{padding:16px}.library-filters select{flex-basis:45%}}
+/* Text fallback for offline navigation if external icon font is not cached. */
+.mobile-nav .nav-item .nav-icon{min-height:21px}
