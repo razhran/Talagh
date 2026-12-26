@@ -1,49 +1,115 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#f7f8fc" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Talagh" />
-  <meta name="description" content="Talagh (طلاقة) helps you master advanced everyday, workplace and engineering English, with a flexible weekly learning schedule." />
-  <link rel="manifest" href="manifest.webmanifest?v=3.0" />
-  <link rel="icon" type="image/png" href="assets/brand/icon-512.png" />
-  <link rel="apple-touch-icon" href="assets/brand/icon-180.png" />
-  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css" />
-  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css" />
-  <link rel="stylesheet" href="assets/style.css?v=13" />
-  <link rel="stylesheet" href="assets/talagh.css?v=13" />
-  <link rel="stylesheet" href="assets/native.css?v=3.0" />
-  <link rel="stylesheet" href="assets/brand.css?v=14" />
-  <title>Talagh V3.0 — طلاقة | Learn with confidence</title>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <meta name="theme-color" content="#f8f6fc"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="Talagh"/>
+  <meta name="description" content="Talagh (طلاقة) — practical vocabulary, thoughtful recall and a sustainable weekly rhythm."/>
+  <link rel="manifest" href="manifest.webmanifest?v=5.1"/>
+  <link rel="icon" type="image/png" href="assets/brand/icon-512.png"/>
+  <link rel="apple-touch-icon" href="assets/brand/icon-180.png"/>
+  <link rel="stylesheet" href="assets/identity.css?v=5.1"/>
+  <title>Talagh | طلاقة — Learn fewer words. Use them better.</title>
 </head>
 <body>
-  <div class="splash-screen brand-splash" id="splash-screen" aria-label="Talagh opening screen">
-    <div class="splash-pattern" aria-hidden="true"></div>
-    <div class="splash-ribbon splash-ribbon-one" aria-hidden="true"></div>
-    <div class="splash-ribbon splash-ribbon-two" aria-hidden="true"></div>
-    <div class="splash-halo" aria-hidden="true"></div>
-    <div class="splash-content brand-splash-content"><img src="assets/brand/symbol.png" alt="Talagh symbol"/><h1>Talagh</h1><span lang="ar" class="splash-arabic">طلاقة</span><p>LEARN <b>•</b> EXPRESS <b>•</b> BE FLUENT</p></div>
-    <button type="button" data-skip-splash aria-label="Skip opening animation">Skip intro</button>
+  <div class="sky" id="identity-sky" aria-hidden="true">
+    <div class="sky-ambient"></div>
+    <div class="sky-glow"></div>
+    <div class="sky-orbit"><i class="sky-star star-one"></i><i class="sky-star star-two"></i><i class="sky-star star-three"></i></div>
+    <div class="sky-burst" id="sky-burst"></div>
+  </div>
+  <div class="splash-screen" id="splash-screen" aria-label="Talagh opening screen">
+    <div class="splash-star" aria-hidden="true"></div>
+    <div class="splash-content"><h1>Talagh</h1><span lang="ar">طلاقة</span><p>Learn fewer words. Use them better.</p></div>
+    <button type="button" data-skip-splash class="btn btn-quiet">Skip intro</button>
   </div>
   <div class="app-layout">
     <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#dashboard" aria-label="Talagh Home"><img src="assets/Talagh.png" class="brand-logo" alt="" /><span class="brand-text">talagh<span>.</span><small>طَلاقة · YOUR DAILY WORDS</small></span></a>
-      <div class="side-label">EXPLORE</div>
+      <a class="brand" href="#dashboard" aria-label="Talagh Home"><span class="brand-logo-slot" aria-hidden="true"><!-- New approved mark can be inserted here. --></span><span>Talagh<span class="brand-ar" lang="ar">طلاقة</span></span></a>
       <nav class="desktop-nav" id="desktop-nav" aria-label="Main navigation"></nav>
-      <div class="side-footer"><div class="side-info"><span class="online-dot"></span><span>Offline-first · Private by design</span></div><button type="button" class="sidebar-theme" id="theme-toggle" aria-label="Toggle dark mode"><i class="fi fi-rr-palette" aria-hidden="true"></i> <span>Change appearance</span></button></div>
+      <div class="side-footer"><span>Private by design. Offline ready.</span><button type="button" class="sidebar-theme" data-theme-toggle data-action="theme" aria-label="Change appearance">Appearance</button></div>
     </aside>
-    <div class="main-shell">
-      <header class="topbar"><div class="mobile-brand"><img src="assets/Talagh.png" alt="" class="mobile-logo" /><span>talagh<small>طلاقة</small></span></div><div class="breadcrumb" id="breadcrumb">YOUR WORKSPACE <span>/</span> OVERVIEW</div><div class="top-actions"><span class="date-label" id="current-date"></span><a href="#settings" class="avatar" aria-label="Open settings"><i class="fi fi-rr-settings" aria-hidden="true"></i></a></div></header>
-      <main id="view" tabindex="-1" aria-live="polite"></main>
-      <footer class="footer"><span>TALAGH · طلاقة</span><span>Made for progress, one word at a time. · <a href="https://www.flaticon.com/uicons" target="_blank" rel="noopener noreferrer">Icons by Flaticon</a></span></footer>
+    <div class="main-shell" id="main-shell">
+      <header class="topbar">
+        <a class="mobile-brand" href="#dashboard" aria-label="Talagh Home"><span class="brand-logo-slot" aria-hidden="true"></span><span>Talagh<span class="brand-ar" lang="ar">طلاقة</span></span></a>
+        <div class="breadcrumb" id="breadcrumb">HOME</div>
+        <div class="top-actions"><span class="date-label" id="current-date"></span><button type="button" class="header-icon" id="theme-toggle" data-theme-toggle data-action="theme" aria-label="Change appearance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 15A9 9 0 0 1 9 3.5 9 9 0 1 0 20.5 15Z"/></svg></button><a href="#settings" class="header-icon settings-shortcut" aria-label="Open settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m10 3-.6 2.4-2.1 1.2L5 6l-2 3.5 1.8 1.8v2.4L3 15.5 5 19l2.3-.6 2.1 1.2L10 22h4l.6-2.4 2.1-1.2L19 19l2-3.5-1.8-1.8v-2.4L21 9.5 19 6l-2.3.6-2.1-1.2L14 3Z"/></svg></a></div>
+      </header>
+      <main id="view" tabindex="-1" aria-busy="true"><section class="panel lesson-overview" role="status"><h1>Opening Talagh</h1><p id="startup-stage">Loading application files…</p></section></main>
+      <footer class="footer"><span>Talagh · طلاقة</span><a href="#progress">Your progress</a></footer>
     </div>
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
   <div id="toast" role="status" aria-live="polite"></div>
-  <noscript><p style="padding:3rem;text-align:center">Please enable JavaScript to use Talagh.</p></noscript>
-  <script type="module" src="js/app.js?v=3.0"></script>
+  <noscript><style>#splash-screen{display:none}</style><p style="padding:3rem;text-align:center">Please enable JavaScript to use Talagh.</p></noscript>
+  <script>
+/* The opening animation cannot own the application's startup.
+   This classic bootstrap runs before the module graph or IndexedDB work. */
+(function(){
+ 'use strict';
+ var w=window,d=document,view=d.getElementById('view'),overlay=d.getElementById('splash-screen');
+ var skip=overlay.querySelector('[data-skip-splash]'),started=Date.now(),closed=false,complete=false,finishTimer,deadline;
+ var sessionKey='talagh-splash-shown',prior=false,currentStage='Loading application files';
+ try{prior=w.sessionStorage.getItem(sessionKey)==='1';}catch(_){}
+ function markShown(){try{w.sessionStorage.setItem(sessionKey,'1');}catch(_){}}
+ function close(immediate){
+  if(closed)return;closed=true;w.clearTimeout(finishTimer);overlay.classList.add('splash-leaving');
+  overlay.setAttribute('aria-hidden','true');
+  if(immediate)overlay.remove();else w.setTimeout(function(){overlay.remove();},320);
+ }
+ // Works while modules, vocabulary or storage are still loading.
+ skip.addEventListener('click',function(){markShown();close(false);});
+ function stage(label){
+  currentStage=label;var node=d.getElementById('startup-stage');if(node)node.textContent=label+'…';
+ }
+ function fail(label,error){
+  if(complete)return;
+  w.clearTimeout(deadline);close(true);view.removeAttribute('aria-busy');
+  view.innerHTML='';
+  var panel=d.createElement('section');panel.className='panel lesson-overview';panel.setAttribute('role','alert');
+  var title=d.createElement('h1');title.textContent='Could not start Talagh';
+  var message=d.createElement('p');message.textContent=label+': '+(error&&error.message?error.message:String(error||'Startup did not finish.'));
+  var hint=d.createElement('p');hint.className='muted';
+  hint.textContent=location.protocol==='file:'?'Make sure you extracted the whole ZIP. If local storage is blocked, use localhost (see README). Your existing data has not been cleared.':'Reload on the same address. If browser storage is blocked, allow it for this site. Your existing data has not been cleared.';
+  var retry=d.createElement('button');retry.type='button';retry.className='btn btn-primary';retry.textContent='Retry';retry.addEventListener('click',function(){location.reload();});
+  panel.append(title,message,hint,retry);view.append(panel);
+ }
+ function ready(options){
+  if(complete)return;complete=true;w.clearTimeout(deadline);view.removeAttribute('aria-busy');
+  if(closed)return;
+  if(options.isNew||!options.splash||prior){close(true);return;}
+  markShown();
+  var reduce=options.motion===false;
+  try{reduce=reduce||w.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(_){}
+  finishTimer=w.setTimeout(function(){close(false);},Math.max(0,(reduce?750:2200)-(Date.now()-started)));
+ }
+ w.TalaghBoot={stage:stage,ready:ready,fail:fail,localWords:null};
+ if(prior)close(true);
+ deadline=w.setTimeout(function(){
+  var error=new Error('Startup is taking too long. You can retry without deleting any data.');
+  console.error('Talagh startup timeout:',currentStage,error);fail(currentStage,error);
+ },20000);
+ function load(src,isModule,essential){
+  var script=d.createElement('script');
+  if(isModule)script.type='module';
+  script.src=src;
+  script.addEventListener('error',function(){
+   var error=new Error('Unable to load '+src);console.error('Talagh script load failed:',error);
+   if(essential)fail('Loading application files',error);
+  });
+  d.body.append(script);
+ }
+ if(location.protocol==='file:'){
+  // Classic self-contained build uses the identical source modules and embedded bank.
+  load('js/app-local.js',false,true);
+ }else{
+  load('js/app.js?v=5.1',true,true);
+  load('js/identity-motion.js?v=5.1',true,false);
+ }
+})();
+  </script>
 </body>
 </html>
