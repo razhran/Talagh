@@ -9,3 +9,17 @@ export async function bulkPut(store,objects){if(!objects.length)return;const db=
 export async function clearAll(){const db=await openDB();return new Promise((resolve,reject)=>{const tx=db.transaction(STORE_NAMES,'readwrite');for(const store of STORE_NAMES)tx.objectStore(store).clear();tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);});}
 export async function replaceAll(data){const db=await openDB();return new Promise((resolve,reject)=>{const tx=db.transaction(STORE_NAMES,'readwrite');for(const store of STORE_NAMES){tx.objectStore(store).clear();for(const obj of data[store]||[])tx.objectStore(store).put(obj);}tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);});}
 export {STORE_NAMES};
+
+// Atomic completion: daily record, progress and attempts either all commit or none do.
+export async function commitLearning({day,progress=[],attempts=[],meta=[],removeMeta=[]}){
+ const db=await openDB();
+ return new Promise((resolve,reject)=>{
+  const tx=db.transaction(['days','progress','attempts','meta'],'readwrite');
+  if(day)tx.objectStore('days').put(day);
+  for(const p of progress)tx.objectStore('progress').put(p);
+  for(const a of attempts)tx.objectStore('attempts').put(a);
+  for(const m of meta)tx.objectStore('meta').put(m);
+  for(const id of removeMeta)tx.objectStore('meta').delete(id);
+  tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||new Error('Transaction aborted'));
+ });
+}

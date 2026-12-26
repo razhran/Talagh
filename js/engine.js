@@ -100,6 +100,7 @@ export function makeQuickReviewQuestions(wordIds,words,enabled=['choice','typing
 export function learningDay(day,settings={}){
  if((settings.vacations||[]).some(v=>day>=v.start&&day<=v.end))return 'vacation';
  const mode=[...(settings.modeHistory||[])].reverse().find(v=>v.from<=day)?.mode||'daily';
+ if(mode==='unified')return ['words','words','review','words','words','review','rest'][new Date(day+'T12:00:00').getDay()];
  if(mode!=='alternating')return 'daily';
  const weekday=new Date(day+'T12:00:00').getDay();return weekday===6?'rest':weekday%2===0?'words':'review';
 }
