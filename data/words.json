@@ -414,12 +414,28 @@
   {
     "id": "w026",
     "word": "Prioritize",
-    "arabic": "يعطي أولوية",
-    "definition": "Decide what is most important to address first.",
-    "example": "Prioritize tasks that affect personnel safety.",
-    "category": "General",
-    "level": "B2+",
-    "source": "builtin"
+    "arabic": "يرتب حسب الأولوية",
+    "definition": "Decide which things are most important.",
+    "example": "We need to prioritize urgent requests.",
+    "category": "Workplace",
+    "level": "B2",
+    "source": "builtin",
+    "examples": [
+      {
+        "en": "We need to prioritize urgent requests.",
+        "ar": "نحتاج إلى إعطاء الطلبات العاجلة الأولوية."
+      },
+      {
+        "en": "Try to prioritize the most important tasks.",
+        "ar": "حاول ترتيب أهم المهام حسب الأولوية."
+      }
+    ],
+    "reviewExample": {
+      "en": "Managers must prioritize safety.",
+      "ar": "يجب على المديرين إعطاء السلامة الأولوية."
+    },
+    "topic": "Work",
+    "curriculumRank": 128
   },
   {
     "id": "w027",
@@ -2008,11 +2024,11 @@
   {
     "id": "v7-034",
     "word": "Let down",
-    "arabic": "يخيّب أمل",
-    "definition": "To disappoint someone.",
-    "example": "I felt let down when nobody showed up.",
+    "arabic": "يخذل",
+    "definition": "Fail to support someone as expected.",
+    "example": "I don't want to let down my team.",
     "category": "General",
-    "level": "B2+",
+    "level": "B1",
     "source": "builtin",
     "register": "informal",
     "usage": "conversational",
@@ -2029,16 +2045,32 @@
         "arabic": "يترك شعره منسدلًا",
         "definition": "loosen hair so it hangs down"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "I don't want to let down my team.",
+        "ar": "لا أريد أن أخذل فريقي."
+      },
+      {
+        "en": "He felt let down by his friend.",
+        "ar": "شعر بأن صديقه خذله."
+      }
+    ],
+    "topic": "Feelings",
+    "curriculumRank": 47,
+    "reviewExample": {
+      "en": "They promised not to let down their customers.",
+      "ar": "وعدوا بألا يخذلوا عملاءهم."
+    }
   },
   {
     "id": "v7-035",
     "word": "Fed up",
-    "arabic": "سئم تمامًا",
-    "definition": "Annoyed because something has continued too long.",
-    "example": "I'm fed up with hearing the same excuse.",
+    "arabic": "سئم أو ضاق ذرعًا",
+    "definition": "Be tired and annoyed by an ongoing situation.",
+    "example": "I'm fed up with the noise.",
     "category": "General",
-    "level": "B2+",
+    "level": "B1",
     "source": "builtin",
     "register": "informal",
     "usage": "conversational",
@@ -2047,16 +2079,32 @@
         "arabic": "سئم أو ضاق ذرعًا",
         "definition": "tired and irritated by a situation"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "I'm fed up with the noise.",
+        "ar": "لقد سئمت الضوضاء."
+      },
+      {
+        "en": "She's fed up with waiting.",
+        "ar": "لقد سئمت الانتظار."
+      }
+    ],
+    "topic": "Feelings",
+    "curriculumRank": 44,
+    "reviewExample": {
+      "en": "He's fed up with the long commute.",
+      "ar": "لقد سئم مشوار العمل الطويل."
+    }
   },
   {
     "id": "v7-036",
     "word": "Put up with",
-    "arabic": "يتحمّل أمرًا مزعجًا",
-    "definition": "To tolerate something unpleasant.",
-    "example": "I can't put up with that noise all night.",
+    "arabic": "يتحمّل على مضض",
+    "definition": "Tolerate something unpleasant.",
+    "example": "I can't put up with this noise anymore.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "informal",
     "usage": "conversational",
@@ -2065,7 +2113,23 @@
         "arabic": "يتحمل شيئًا مزعجًا",
         "definition": "tolerate someone or something unpleasant"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "I can't put up with this noise anymore.",
+        "ar": "لم أعد أستطيع تحمل هذه الضوضاء."
+      },
+      {
+        "en": "We had to put up with long delays.",
+        "ar": "اضطررنا إلى تحمل تأخيرات طويلة."
+      }
+    ],
+    "topic": "Feelings",
+    "curriculumRank": 50,
+    "reviewExample": {
+      "en": "We shouldn't have to put up with rude behavior.",
+      "ar": "لا يفترض أن نضطر إلى تحمل السلوك الوقح."
+    }
   },
   {
     "id": "v7-037",
@@ -2088,11 +2152,11 @@
   {
     "id": "v7-038",
     "word": "Run into",
-    "arabic": "يواجه مصادفةً أو يصادف",
-    "definition": "To encounter a person or problem unexpectedly.",
-    "example": "We ran into a problem during the final test.",
+    "arabic": "يصادف",
+    "definition": "Meet someone unexpectedly.",
+    "example": "You might run into Ali at the mall.",
     "category": "General",
-    "level": "B2+",
+    "level": "B1",
     "source": "builtin",
     "register": "informal",
     "usage": "conversational",
@@ -2109,7 +2173,23 @@
         "arabic": "يصطدم بشيء",
         "definition": "collide with something"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "You might run into Ali at the mall.",
+        "ar": "قد تصادف عليًا في المركز التجاري."
+      },
+      {
+        "en": "I often run into old friends here.",
+        "ar": "كثيرًا ما أصادف أصدقاء قدامى هنا."
+      }
+    ],
+    "topic": "Daily life",
+    "curriculumRank": 56,
+    "reviewExample": {
+      "en": "Did you run into anyone you knew?",
+      "ar": "هل صادفت أحدًا تعرفه؟"
+    }
   },
   {
     "id": "v7-039",
@@ -2136,11 +2216,11 @@
   {
     "id": "v7-040",
     "word": "Hold back",
-    "arabic": "يكبح أو يمتنع عن إظهار",
-    "definition": "To stop yourself from expressing or doing something.",
-    "example": "She held back tears until she got home.",
+    "arabic": "يكبح أو يمتنع عن التعبير",
+    "definition": "Stop yourself from expressing or doing something.",
+    "example": "He tried to hold back his tears.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "neutral",
     "usage": "general",
@@ -2157,16 +2237,32 @@
         "arabic": "يحجب معلومات",
         "definition": "withhold information"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "He tried to hold back his tears.",
+        "ar": "حاول حبس دموعه."
+      },
+      {
+        "en": "Don't hold back your ideas in the meeting.",
+        "ar": "لا تكتم أفكارك في الاجتماع."
+      }
+    ],
+    "reviewExample": {
+      "en": "She couldn't hold back her laughter.",
+      "ar": "لم تستطع كبح ضحكتها."
+    },
+    "topic": "Feelings",
+    "curriculumRank": 150
   },
   {
     "id": "v7-041",
     "word": "Open up",
-    "arabic": "يبوح بمشاعره",
-    "definition": "To begin sharing personal thoughts or feelings.",
-    "example": "He finally opened up about what bothered him.",
+    "arabic": "يفصح عن مشاعره",
+    "definition": "Start talking about private thoughts and feelings.",
+    "example": "It took time for him to open up.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "informal",
     "usage": "conversational",
@@ -2183,7 +2279,23 @@
         "arabic": "تظهر فرص جديدة",
         "definition": "become available"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "It took time for him to open up.",
+        "ar": "استغرق الأمر وقتًا حتى أفصح عن مشاعره."
+      },
+      {
+        "en": "I find it easier to open up to close friends.",
+        "ar": "أجد أن الإفصاح عن مشاعري أسهل مع الأصدقاء المقربين."
+      }
+    ],
+    "topic": "Feelings",
+    "curriculumRank": 49,
+    "reviewExample": {
+      "en": "She began to open up about her worries.",
+      "ar": "بدأت تفصح عن مخاوفها."
+    }
   },
   {
     "id": "v7-042",
@@ -2241,11 +2353,11 @@
   {
     "id": "v7-044",
     "word": "Move on",
-    "arabic": "يتجاوز تجربة ويمضي قدمًا",
-    "definition": "To continue life after a difficult experience.",
-    "example": "It took time, but she eventually moved on.",
+    "arabic": "يتجاوز الموقف ويواصل حياته",
+    "definition": "Stop focusing on the past and continue.",
+    "example": "It's time to move on from that mistake.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "neutral",
     "usage": "general",
@@ -2258,7 +2370,23 @@
         "arabic": "ينتقل إلى موضوع آخر",
         "definition": "change to the next topic"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "It's time to move on from that mistake.",
+        "ar": "حان وقت تجاوز ذلك الخطأ."
+      },
+      {
+        "en": "We need to move on after the disagreement.",
+        "ar": "نحتاج إلى تجاوز الخلاف."
+      }
+    ],
+    "reviewExample": {
+      "en": "She decided to move on and try something new.",
+      "ar": "قررت المضي قدمًا وتجربة شيء جديد."
+    },
+    "topic": "Feelings",
+    "curriculumRank": 149
   },
   {
     "id": "v7-045",
@@ -2289,11 +2417,11 @@
   {
     "id": "v7-046",
     "word": "Break down",
-    "arabic": "ينهار عاطفيًا",
-    "definition": "To lose emotional control, often crying.",
-    "example": "She broke down after weeks of pressure.",
+    "arabic": "يتعطل",
+    "definition": "Stop functioning, usually a machine or vehicle.",
+    "example": "Cars can break down unexpectedly.",
     "category": "General",
-    "level": "B2+",
+    "level": "B1",
     "source": "builtin",
     "register": "neutral",
     "usage": "general",
@@ -2310,7 +2438,23 @@
         "arabic": "يحلّل شيئًا لأجزاء",
         "definition": "divide information into parts"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "Cars can break down unexpectedly.",
+        "ar": "قد تتعطل السيارات بشكل مفاجئ."
+      },
+      {
+        "en": "This printer tends to break down.",
+        "ar": "تميل هذه الطابعة إلى التعطل."
+      }
+    ],
+    "topic": "Problems",
+    "curriculumRank": 63,
+    "reviewExample": {
+      "en": "Old machines may break down more often.",
+      "ar": "قد تتعطل الآلات القديمة أكثر."
+    }
   },
   {
     "id": "v7-047",
@@ -2889,11 +3033,11 @@
   {
     "id": "v7-076",
     "word": "Overwhelmed",
-    "arabic": "مثقل بالضغوط أو المشاعر",
-    "definition": "Feeling unable to cope with too much.",
-    "example": "I felt overwhelmed by all the sudden changes.",
+    "arabic": "مرهَق من كثرة الضغوط",
+    "definition": "Feel unable to cope with too much at once.",
+    "example": "I felt overwhelmed by all the emails.",
     "category": "General",
-    "level": "B2+",
+    "level": "B1",
     "source": "builtin",
     "register": "neutral",
     "usage": "general",
@@ -2906,7 +3050,23 @@
         "arabic": "غمرته المشاعر",
         "definition": "deeply affected by an emotion"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "I felt overwhelmed by all the emails.",
+        "ar": "شعرت بالإرهاق بسبب كثرة الرسائل."
+      },
+      {
+        "en": "She was overwhelmed by the workload.",
+        "ar": "كانت مرهقة من عبء العمل."
+      }
+    ],
+    "topic": "Feelings",
+    "curriculumRank": 46,
+    "reviewExample": {
+      "en": "I was overwhelmed by the amount of information.",
+      "ar": "شعرت بالإرهاق بسبب كثرة المعلومات."
+    }
   },
   {
     "id": "v7-077",
@@ -3539,11 +3699,11 @@
   {
     "id": "v7-108",
     "word": "Reassure",
-    "arabic": "يطمئن شخصًا",
-    "definition": "To make someone feel less worried.",
-    "example": "Her message reassured him that everything was fine.",
+    "arabic": "يطمئن",
+    "definition": "Help someone feel less worried.",
+    "example": "I tried to reassure my friend.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "neutral",
     "usage": "general",
@@ -3556,7 +3716,23 @@
         "arabic": "يؤكد مجددًا",
         "definition": "provide renewed assurance"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "I tried to reassure my friend.",
+        "ar": "حاولت طمأنة صديقي."
+      },
+      {
+        "en": "The manager wants to reassure the team.",
+        "ar": "يريد المدير طمأنة الفريق."
+      }
+    ],
+    "reviewExample": {
+      "en": "Can you reassure her that everything is fine?",
+      "ar": "هل يمكنك طمأنتها بأن كل شيء على ما يرام؟"
+    },
+    "topic": "Feelings",
+    "curriculumRank": 148
   },
   {
     "id": "v7-109",
@@ -5161,11 +5337,11 @@
   {
     "id": "v7-189",
     "word": "For what it's worth",
-    "arabic": "لعل رأيي يفيدك",
-    "definition": "Used to offer an opinion without insisting on it.",
-    "example": "For what it's worth, I think you handled it well.",
+    "arabic": "على أي حال، ولعل هذا يفيدك",
+    "definition": "Offer an opinion without claiming it is important.",
+    "example": "For what it's worth, I think you did well.",
     "category": "General",
-    "level": "C1",
+    "level": "B2",
     "source": "builtin",
     "register": "informal",
     "usage": "conversational",
@@ -5174,16 +5350,32 @@
         "arabic": "لعل رأيي يساعد رغم محدوديته",
         "definition": "offering an opinion modestly"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "For what it's worth, I think you did well.",
+        "ar": "لعل هذا يفيدك: أعتقد أنك أحسنت."
+      },
+      {
+        "en": "For what it's worth, I'd choose the smaller car.",
+        "ar": "ولعل هذا يفيدك: سأختار السيارة الأصغر."
+      }
+    ],
+    "topic": "Conversation",
+    "curriculumRank": 80,
+    "reviewExample": {
+      "en": "For what it's worth, your explanation helped me.",
+      "ar": "ولعل هذا يفيدك: لقد ساعدني شرحك."
+    }
   },
   {
     "id": "v7-190",
     "word": "To some extent",
     "arabic": "إلى حد ما",
-    "definition": "Partly, but not completely.",
-    "example": "I agree with that point to some extent.",
+    "definition": "Indicate partial agreement or truth.",
+    "example": "I agree to some extent.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "formal",
     "usage": "general",
@@ -5192,7 +5384,23 @@
         "arabic": "إلى حدّ ما",
         "definition": "partly or in some measure"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "I agree to some extent.",
+        "ar": "أوافق إلى حد ما."
+      },
+      {
+        "en": "The weather affects sales to some extent.",
+        "ar": "يؤثر الطقس على المبيعات إلى حد ما."
+      }
+    ],
+    "reviewExample": {
+      "en": "To some extent, the mistake was understandable.",
+      "ar": "إلى حد ما، كان الخطأ مفهومًا."
+    },
+    "topic": "Opinions",
+    "curriculumRank": 138
   },
   {
     "id": "v7-191",
@@ -5219,11 +5427,11 @@
   {
     "id": "v7-192",
     "word": "On second thought",
-    "arabic": "بعد إعادة التفكير",
-    "definition": "Used when changing an earlier decision.",
-    "example": "On second thought, let's leave a little earlier.",
+    "arabic": "بعد التفكير مرة أخرى",
+    "definition": "Introduce a change of mind.",
+    "example": "On second thought, I'll stay home.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "informal",
     "usage": "conversational",
@@ -5232,16 +5440,32 @@
         "arabic": "بعد إعادة النظر",
         "definition": "after reconsidering"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "On second thought, I'll stay home.",
+        "ar": "بعد التفكير مرة أخرى، سأبقى في المنزل."
+      },
+      {
+        "en": "On second thought, let's book an earlier flight.",
+        "ar": "بعد التفكير مرة أخرى، لنحجز رحلة أبكر."
+      }
+    ],
+    "topic": "Conversation",
+    "curriculumRank": 79,
+    "reviewExample": {
+      "en": "On second thought, we don't need another chair.",
+      "ar": "بعد التفكير مرة أخرى، لا نحتاج إلى كرسي آخر."
+    }
   },
   {
     "id": "v7-193",
     "word": "That being said",
-    "arabic": "مع ذلك أو رغم ما سبق",
-    "definition": "Used to introduce a contrasting point.",
-    "example": "The design is simple; that being said, it works well.",
+    "arabic": "ومع ذلك",
+    "definition": "Introduce a contrasting qualification after a statement.",
+    "example": "It's expensive. That being said, it's very reliable.",
     "category": "General",
-    "level": "C1",
+    "level": "B2",
     "source": "builtin",
     "register": "neutral",
     "usage": "general",
@@ -5250,7 +5474,23 @@
         "arabic": "مع ذلك",
         "definition": "however, despite the previous point"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "It's expensive. That being said, it's very reliable.",
+        "ar": "إنه غالٍ. ومع ذلك، فهو موثوق جدًا."
+      },
+      {
+        "en": "I like the idea. That being said, we need more details.",
+        "ar": "تعجبني الفكرة. ومع ذلك، نحتاج إلى تفاصيل أكثر."
+      }
+    ],
+    "topic": "Conversation",
+    "curriculumRank": 78,
+    "reviewExample": {
+      "en": "The trip was tiring. That being said, I'd go again.",
+      "ar": "كانت الرحلة متعبة. ومع ذلك، سأكررها."
+    }
   },
   {
     "id": "v7-194",
@@ -5291,11 +5531,11 @@
   {
     "id": "v7-196",
     "word": "Take it personally",
-    "arabic": "يعتبر الأمر إساءة شخصية",
-    "definition": "To feel that criticism is directed at you.",
-    "example": "Try not to take the feedback personally.",
+    "arabic": "يأخذ الأمر على محمل شخصي",
+    "definition": "Feel that a comment or action is directed against you.",
+    "example": "Try not to take it personally.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "informal",
     "usage": "conversational",
@@ -5304,7 +5544,23 @@
         "arabic": "يعتبر النقد موجهًا لشخصه",
         "definition": "interpret remarks as a personal attack"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "Try not to take it personally.",
+        "ar": "حاول ألا تأخذ الأمر على محمل شخصي."
+      },
+      {
+        "en": "She tends to take it personally when people disagree.",
+        "ar": "تميل إلى أخذ الأمر شخصيًا عندما يختلف الناس معها."
+      }
+    ],
+    "topic": "Feelings",
+    "curriculumRank": 48,
+    "reviewExample": {
+      "en": "Please don't take it personally; it's a business decision.",
+      "ar": "لا تأخذ الأمر على محمل شخصي؛ إنه قرار عمل."
+    }
   },
   {
     "id": "v7-197",
@@ -5487,20 +5743,35 @@
   {
     "id": "exp0007",
     "word": "Clarify",
-    "arabic": "يوضح ويزيل اللبس",
-    "definition": "To make a statement or idea easier to understand.",
-    "example": "Could you clarify what you mean by success?",
-    "category": "Workplace",
-    "level": "B2+",
+    "arabic": "يوضّح",
+    "definition": "Make something easier to understand.",
+    "example": "Could you clarify the instructions?",
+    "category": "General",
+    "level": "B1",
     "source": "builtin",
     "register": "Neutral / Formal",
-    "topic": "Writing & Presentation",
+    "topic": "Clarification",
     "otherMeanings": [
       {
         "arabic": "يزيل الغموض",
         "definition": "make something clear"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "Could you clarify the instructions?",
+        "ar": "هل يمكنك توضيح التعليمات؟"
+      },
+      {
+        "en": "I want to clarify my position.",
+        "ar": "أريد توضيح موقفي."
+      }
+    ],
+    "curriculumRank": 16,
+    "reviewExample": {
+      "en": "Can you clarify what the fee covers?",
+      "ar": "هل يمكنك توضيح ما تشمله الرسوم؟"
+    }
   },
   {
     "id": "exp0008",
@@ -5778,19 +6049,34 @@
     "id": "exp0022",
     "word": "On the other hand",
     "arabic": "من ناحية أخرى",
-    "definition": "Used to introduce another side of an argument.",
-    "example": "On the other hand, the cheaper option has limits.",
-    "category": "Workplace",
-    "level": "B2+",
+    "definition": "Introduce a contrasting consideration.",
+    "example": "It's cheap. On the other hand, it's quite old.",
+    "category": "General",
+    "level": "B2",
     "source": "builtin",
     "register": "Neutral",
-    "topic": "Writing & Presentation",
+    "topic": "Opinions",
     "otherMeanings": [
       {
         "arabic": "من ناحية أخرى",
         "definition": "introducing a contrasting view"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "It's cheap. On the other hand, it's quite old.",
+        "ar": "إنه رخيص. ومن ناحية أخرى، فهو قديم جدًا."
+      },
+      {
+        "en": "The job is stressful. On the other hand, I learn a lot.",
+        "ar": "الوظيفة مرهقة. ومن ناحية أخرى، أتعلم الكثير."
+      }
+    ],
+    "reviewExample": {
+      "en": "On the other hand, waiting could save us money.",
+      "ar": "من ناحية أخرى، قد يوفر الانتظار علينا المال."
+    },
+    "curriculumRank": 139
   },
   {
     "id": "exp0023",
@@ -5818,10 +6104,10 @@
     "id": "exp0024",
     "word": "Bring up",
     "arabic": "يطرح موضوعًا",
-    "definition": "To mention a subject for discussion.",
-    "example": "She brought up an issue nobody had considered.",
+    "definition": "Introduce a topic for discussion.",
+    "example": "I'd like to bring up one concern.",
     "category": "General",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "Conversational",
     "topic": "Conversation",
@@ -5838,25 +6124,55 @@
         "arabic": "يتقيأ",
         "definition": "vomit"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "I'd like to bring up one concern.",
+        "ar": "أود طرح أحد المخاوف."
+      },
+      {
+        "en": "Don't bring up that issue during dinner.",
+        "ar": "لا تطرح تلك المسألة أثناء العشاء."
+      }
+    ],
+    "reviewExample": {
+      "en": "Can I bring up something from yesterday?",
+      "ar": "هل يمكنني طرح أمر من الأمس؟"
+    },
+    "curriculumRank": 108
   },
   {
     "id": "exp0025",
     "word": "Point out",
-    "arabic": "يشير إلى شيء مهم",
-    "definition": "To draw attention to a fact or detail.",
-    "example": "He pointed out a flaw in the plan.",
-    "category": "Workplace",
-    "level": "B2+",
+    "arabic": "يلفت الانتباه إلى",
+    "definition": "Draw attention to a detail or fact.",
+    "example": "I'd like to point out a small error.",
+    "category": "General",
+    "level": "B2",
     "source": "builtin",
     "register": "Conversational / Neutral",
-    "topic": "Writing & Presentation",
+    "topic": "Conversation",
     "otherMeanings": [
       {
         "arabic": "يلفت الانتباه إلى شيء",
         "definition": "draw attention to a fact"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "I'd like to point out a small error.",
+        "ar": "أود لفت الانتباه إلى خطأ صغير."
+      },
+      {
+        "en": "Please point out anything that's unclear.",
+        "ar": "أشر من فضلك إلى أي شيء غير واضح."
+      }
+    ],
+    "reviewExample": {
+      "en": "She wants to point out an important difference.",
+      "ar": "تريد الإشارة إلى اختلاف مهم."
+    },
+    "curriculumRank": 109
   },
   {
     "id": "exp0026",
@@ -6263,20 +6579,35 @@
   {
     "id": "exp0047",
     "word": "In the long run",
-    "arabic": "على المدى البعيد",
-    "definition": "Over an extended period of time.",
-    "example": "In the long run, practice matters more than perfection.",
-    "category": "Workplace",
-    "level": "B2+",
+    "arabic": "على المدى الطويل",
+    "definition": "Refer to results over a long period.",
+    "example": "This decision will save money in the long run.",
+    "category": "General",
+    "level": "B2",
     "source": "builtin",
     "register": "Neutral",
-    "topic": "Writing & Presentation",
+    "topic": "Planning",
     "otherMeanings": [
       {
         "arabic": "على المدى الطويل",
         "definition": "over a long period"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "This decision will save money in the long run.",
+        "ar": "سيوفر هذا القرار المال على المدى الطويل."
+      },
+      {
+        "en": "Practice pays off in the long run.",
+        "ar": "تؤتي الممارسة ثمارها على المدى الطويل."
+      }
+    ],
+    "curriculumRank": 89,
+    "reviewExample": {
+      "en": "Learning gradually is more useful in the long run.",
+      "ar": "التعلم التدريجي أكثر فائدة على المدى الطويل."
+    }
   },
   {
     "id": "exp0048",
@@ -6354,19 +6685,34 @@
     "id": "exp0052",
     "word": "Not necessarily",
     "arabic": "ليس بالضرورة",
-    "definition": "Not always or not in every case.",
-    "example": "A difficult word is not necessarily a useful one.",
+    "definition": "Reject a conclusion that is not always true.",
+    "example": "An expensive product is not necessarily better.",
     "category": "General",
-    "level": "B2+",
+    "level": "B1",
     "source": "builtin",
     "register": "Neutral",
-    "topic": "Conversation",
+    "topic": "Opinions",
     "otherMeanings": [
       {
         "arabic": "ليس بالضرورة",
         "definition": "not always or inevitably"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "An expensive product is not necessarily better.",
+        "ar": "المنتج الغالي ليس بالضرورة أفضل."
+      },
+      {
+        "en": "Not necessarily; there may be another reason.",
+        "ar": "ليس بالضرورة؛ قد يكون هناك سبب آخر."
+      }
+    ],
+    "reviewExample": {
+      "en": "A quick answer is not necessarily a good answer.",
+      "ar": "الإجابة السريعة ليست بالضرورة إجابة جيدة."
+    },
+    "curriculumRank": 134
   },
   {
     "id": "exp0053",
@@ -6484,19 +6830,34 @@
     "id": "exp0059",
     "word": "Get to the point",
     "arabic": "يدخل في صلب الموضوع",
-    "definition": "To say the important part without delay.",
-    "example": "I'll get to the point: we need a simpler plan.",
-    "category": "Workplace",
-    "level": "B2+",
+    "definition": "Speak directly about the main issue.",
+    "example": "Let's get to the point.",
+    "category": "General",
+    "level": "B2",
     "source": "builtin",
     "register": "Conversational",
-    "topic": "Writing & Presentation",
+    "topic": "Clarification",
     "otherMeanings": [
       {
         "arabic": "يدخل في صلب الموضوع",
         "definition": "stop digressing and say what matters"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "Let's get to the point.",
+        "ar": "لندخل في صلب الموضوع."
+      },
+      {
+        "en": "Try to get to the point quickly.",
+        "ar": "حاول الدخول في صلب الموضوع بسرعة."
+      }
+    ],
+    "curriculumRank": 20,
+    "reviewExample": {
+      "en": "We have five minutes, so please get to the point.",
+      "ar": "لدينا خمس دقائق، لذا ادخل في صلب الموضوع من فضلك."
+    }
   },
   {
     "id": "exp0060",
@@ -6803,14 +7164,14 @@
   {
     "id": "exp0075",
     "word": "Address an issue",
-    "arabic": "يعالج قضية أو يتناولها",
-    "definition": "To deal with a particular problem or subject.",
-    "example": "The talk will address an issue students often face.",
+    "arabic": "يعالج مشكلة",
+    "definition": "Take action to deal with a problem.",
+    "example": "We must address an issue with the payment system.",
     "category": "Workplace",
-    "level": "B2+",
+    "level": "B2",
     "source": "builtin",
     "register": "Neutral / Formal",
-    "topic": "Writing & Presentation",
+    "topic": "Work",
     "otherMeanings": [
       {
         "arabic": "يتعامل مع مشكلة",
@@ -6820,7 +7181,22 @@
         "arabic": "يتناول قضية في حديث",
         "definition": "discuss an issue"
       }
-    ]
+    ],
+    "examples": [
+      {
+        "en": "We must address an issue with the payment system.",
+        "ar": "علينا معالجة مشكلة في نظام الدفع."
+      },
+      {
+        "en": "The manager wants to address an issue raised by staff.",
+        "ar": "يريد المدير معالجة مشكلة أثارها الموظفون."
+      }
+    ],
+    "curriculumRank": 39,
+    "reviewExample": {
+      "en": "We need to address an issue with the booking page.",
+      "ar": "نحتاج إلى معالجة مشكلة في صفحة الحجز."
+    }
   },
   {
     "id": "exp0076",
@@ -8001,5 +8377,3853 @@
         "definition": "choose not to state something"
       }
     ]
+  },
+  {
+    "id": "practical-001",
+    "source": "builtin",
+    "word": "Could you",
+    "arabic": "هل يمكنك أن",
+    "definition": "A polite way to ask someone to do something.",
+    "example": "Could you open the window?",
+    "examples": [
+      {
+        "en": "Could you open the window?",
+        "ar": "هل يمكنك فتح النافذة؟"
+      },
+      {
+        "en": "Could you send me the file?",
+        "ar": "هل يمكنك إرسال الملف إليّ؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "A2",
+    "curriculumRank": 1,
+    "reviewExample": {
+      "en": "Could you check my spelling?",
+      "ar": "هل يمكنك التحقق من هجائي؟"
+    }
+  },
+  {
+    "id": "practical-002",
+    "source": "builtin",
+    "word": "Would you mind",
+    "arabic": "هل تمانع",
+    "definition": "Ask politely if someone is willing to do something.",
+    "example": "Would you mind closing the door?",
+    "examples": [
+      {
+        "en": "Would you mind closing the door?",
+        "ar": "هل تمانع إغلاق الباب؟"
+      },
+      {
+        "en": "Would you mind waiting a minute?",
+        "ar": "هل تمانع الانتظار دقيقة؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "A2",
+    "curriculumRank": 2,
+    "reviewExample": {
+      "en": "Would you mind turning down the music?",
+      "ar": "هل تمانع خفض صوت الموسيقى؟"
+    }
+  },
+  {
+    "id": "practical-003",
+    "source": "builtin",
+    "word": "Let me know",
+    "arabic": "أخبرني",
+    "definition": "Ask someone to tell you when they have information.",
+    "example": "Let me know when you arrive.",
+    "examples": [
+      {
+        "en": "Let me know when you arrive.",
+        "ar": "أخبرني عندما تصل."
+      },
+      {
+        "en": "Let me know if you need help.",
+        "ar": "أخبرني إذا احتجت إلى مساعدة."
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "A2",
+    "curriculumRank": 3,
+    "reviewExample": {
+      "en": "Let me know if the price changes.",
+      "ar": "أخبرني إذا تغير السعر."
+    }
+  },
+  {
+    "id": "practical-004",
+    "source": "builtin",
+    "word": "I'd like to",
+    "arabic": "أودّ أن",
+    "definition": "Express what you want politely.",
+    "example": "I'd like to order a coffee.",
+    "examples": [
+      {
+        "en": "I'd like to order a coffee.",
+        "ar": "أودّ طلب قهوة."
+      },
+      {
+        "en": "I'd like to speak to the manager.",
+        "ar": "أودّ التحدث إلى المدير."
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "A2",
+    "curriculumRank": 4,
+    "reviewExample": {
+      "en": "I'd like to try a different size.",
+      "ar": "أودّ تجربة مقاس مختلف."
+    }
+  },
+  {
+    "id": "practical-005",
+    "source": "builtin",
+    "word": "Could I have",
+    "arabic": "هل يمكنني الحصول على",
+    "definition": "Politely ask for an item or service.",
+    "example": "Could I have a receipt, please?",
+    "examples": [
+      {
+        "en": "Could I have a receipt, please?",
+        "ar": "هل يمكنني الحصول على إيصال، من فضلك؟"
+      },
+      {
+        "en": "Could I have a glass of water?",
+        "ar": "هل يمكنني الحصول على كوب ماء؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 5,
+    "reviewExample": {
+      "en": "Could I have the menu, please?",
+      "ar": "هل يمكنني الحصول على قائمة الطعام من فضلك؟"
+    }
+  },
+  {
+    "id": "practical-006",
+    "source": "builtin",
+    "word": "Do me a favor",
+    "arabic": "أسدِ إليّ معروفًا",
+    "definition": "Ask someone for help with something.",
+    "example": "Can you do me a favor?",
+    "examples": [
+      {
+        "en": "Can you do me a favor?",
+        "ar": "هل يمكنك أن تسدي إليّ معروفًا؟"
+      },
+      {
+        "en": "Please do me a favor and call Sam.",
+        "ar": "من فضلك أسدِ إليّ معروفًا واتصل بسام."
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 6,
+    "reviewExample": {
+      "en": "Could you do me a favor and hold this bag?",
+      "ar": "هل يمكنك أن تسدي إليّ معروفًا وتمسك هذه الحقيبة؟"
+    }
+  },
+  {
+    "id": "practical-007",
+    "source": "builtin",
+    "word": "Get back to me",
+    "arabic": "عاود التواصل معي",
+    "definition": "Ask someone to respond later.",
+    "example": "Please get back to me by Friday.",
+    "examples": [
+      {
+        "en": "Please get back to me by Friday.",
+        "ar": "يرجى الرد عليّ بحلول الجمعة."
+      },
+      {
+        "en": "Can you get back to me after the meeting?",
+        "ar": "هل يمكنك معاودة التواصل معي بعد الاجتماع؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 7,
+    "reviewExample": {
+      "en": "Please get back to me with your decision.",
+      "ar": "يرجى الرد عليّ بقرارك."
+    }
+  },
+  {
+    "id": "practical-008",
+    "source": "builtin",
+    "word": "Feel free to",
+    "arabic": "لا تتردد في",
+    "definition": "Give someone permission or encouragement.",
+    "example": "Feel free to ask questions.",
+    "examples": [
+      {
+        "en": "Feel free to ask questions.",
+        "ar": "لا تتردد في طرح الأسئلة."
+      },
+      {
+        "en": "Feel free to use my desk.",
+        "ar": "لا تتردد في استخدام مكتبي."
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 8,
+    "reviewExample": {
+      "en": "Feel free to bring a friend.",
+      "ar": "لا تتردد في إحضار صديق."
+    }
+  },
+  {
+    "id": "practical-009",
+    "source": "builtin",
+    "word": "Give me a hand",
+    "arabic": "ساعدني",
+    "definition": "Ask someone for practical help.",
+    "example": "Could you give me a hand with this box?",
+    "examples": [
+      {
+        "en": "Could you give me a hand with this box?",
+        "ar": "هل يمكنك مساعدتي في حمل هذا الصندوق؟"
+      },
+      {
+        "en": "Please give me a hand in the kitchen.",
+        "ar": "ساعدني في المطبخ من فضلك."
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 9,
+    "reviewExample": {
+      "en": "Can you give me a hand with the dishes?",
+      "ar": "هل يمكنك مساعدتي في غسل الأطباق؟"
+    }
+  },
+  {
+    "id": "practical-010",
+    "source": "builtin",
+    "word": "Is it okay if",
+    "arabic": "هل من المقبول أن",
+    "definition": "Ask for permission in an informal way.",
+    "example": "Is it okay if I leave early?",
+    "examples": [
+      {
+        "en": "Is it okay if I leave early?",
+        "ar": "هل من المقبول أن أغادر مبكرًا؟"
+      },
+      {
+        "en": "Is it okay if I sit here?",
+        "ar": "هل يمكنني الجلوس هنا؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 10,
+    "reviewExample": {
+      "en": "Is it okay if I borrow your charger?",
+      "ar": "هل يمكنني استعارة شاحنك؟"
+    }
+  },
+  {
+    "id": "practical-011",
+    "source": "builtin",
+    "word": "What do you mean",
+    "arabic": "ماذا تقصد",
+    "definition": "Ask someone to explain what they said.",
+    "example": "What do you mean by that?",
+    "examples": [
+      {
+        "en": "What do you mean by that?",
+        "ar": "ماذا تقصد بذلك؟"
+      },
+      {
+        "en": "What do you mean when you say it's urgent?",
+        "ar": "ماذا تقصد عندما تقول إنه عاجل؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Clarification",
+    "level": "A2",
+    "curriculumRank": 11,
+    "reviewExample": {
+      "en": "What do you mean by a flexible schedule?",
+      "ar": "ماذا تقصد بجدول مرن؟"
+    }
+  },
+  {
+    "id": "practical-012",
+    "source": "builtin",
+    "word": "Say that again",
+    "arabic": "قل ذلك مرة أخرى",
+    "definition": "Ask someone to repeat what they said.",
+    "example": "Could you say that again, please?",
+    "examples": [
+      {
+        "en": "Could you say that again, please?",
+        "ar": "هل يمكنك قول ذلك مرة أخرى من فضلك؟"
+      },
+      {
+        "en": "Please say that again more slowly.",
+        "ar": "رجاءً قل ذلك مرة أخرى ببطء أكثر."
+      }
+    ],
+    "category": "General",
+    "topic": "Clarification",
+    "level": "A2",
+    "curriculumRank": 12,
+    "reviewExample": {
+      "en": "I didn't hear you. Could you say that again?",
+      "ar": "لم أسمعك. هل يمكنك قول ذلك مرة أخرى؟"
+    }
+  },
+  {
+    "id": "practical-013",
+    "source": "builtin",
+    "word": "Find out",
+    "arabic": "يكتشف أو يعرف معلومة",
+    "definition": "Learn a fact you did not know.",
+    "example": "I need to find out what happened.",
+    "examples": [
+      {
+        "en": "I need to find out what happened.",
+        "ar": "أحتاج إلى معرفة ما حدث."
+      },
+      {
+        "en": "Let's find out when the shop opens.",
+        "ar": "لنعرف متى يفتح المتجر."
+      }
+    ],
+    "category": "General",
+    "topic": "Clarification",
+    "level": "A2",
+    "curriculumRank": 13,
+    "reviewExample": {
+      "en": "I'll find out who is available.",
+      "ar": "سأعرف من المتاح."
+    }
+  },
+  {
+    "id": "practical-014",
+    "source": "builtin",
+    "word": "Make sure",
+    "arabic": "يتأكد",
+    "definition": "Check that something is true or done.",
+    "example": "Make sure the door is locked.",
+    "examples": [
+      {
+        "en": "Make sure the door is locked.",
+        "ar": "تأكد من أن الباب مقفل."
+      },
+      {
+        "en": "Please make sure you have your ticket.",
+        "ar": "يرجى التأكد من أن تذكرتك معك."
+      }
+    ],
+    "category": "General",
+    "topic": "Clarification",
+    "level": "B1",
+    "curriculumRank": 14,
+    "reviewExample": {
+      "en": "Make sure your phone is charged.",
+      "ar": "تأكد من أن هاتفك مشحون."
+    }
+  },
+  {
+    "id": "practical-015",
+    "source": "builtin",
+    "word": "Figure out",
+    "arabic": "يفهم أو يجد الحل",
+    "definition": "Work out an answer or solution.",
+    "example": "I can't figure out how this works.",
+    "examples": [
+      {
+        "en": "I can't figure out how this works.",
+        "ar": "لا أستطيع فهم طريقة عمل هذا."
+      },
+      {
+        "en": "We need to figure out a solution.",
+        "ar": "نحتاج إلى إيجاد حل."
+      }
+    ],
+    "category": "General",
+    "topic": "Clarification",
+    "level": "B1",
+    "curriculumRank": 15,
+    "reviewExample": {
+      "en": "We have to figure out why the machine stopped.",
+      "ar": "علينا فهم سبب توقف الآلة."
+    }
+  },
+  {
+    "id": "practical-017",
+    "source": "builtin",
+    "word": "Make sense",
+    "arabic": "يبدو منطقيًا أو مفهومًا",
+    "definition": "Be understandable or logical.",
+    "example": "Your explanation does make sense.",
+    "examples": [
+      {
+        "en": "Your explanation does make sense.",
+        "ar": "شرحك منطقي بالفعل."
+      },
+      {
+        "en": "Does this plan make sense to you?",
+        "ar": "هل تبدو هذه الخطة منطقية بالنسبة لك؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Clarification",
+    "level": "B1",
+    "curriculumRank": 17,
+    "reviewExample": {
+      "en": "The numbers don't make sense to me.",
+      "ar": "الأرقام غير مفهومة بالنسبة لي."
+    }
+  },
+  {
+    "id": "practical-018",
+    "source": "builtin",
+    "word": "In other words",
+    "arabic": "بعبارة أخرى",
+    "definition": "Introduce a clearer way of saying something.",
+    "example": "In other words, we need more time.",
+    "examples": [
+      {
+        "en": "In other words, we need more time.",
+        "ar": "بعبارة أخرى، نحتاج إلى وقت أكثر."
+      },
+      {
+        "en": "In other words, the service is free.",
+        "ar": "بعبارة أخرى، الخدمة مجانية."
+      }
+    ],
+    "category": "General",
+    "topic": "Clarification",
+    "level": "B1",
+    "curriculumRank": 18,
+    "reviewExample": {
+      "en": "In other words, you won't need a car.",
+      "ar": "بعبارة أخرى، لن تحتاج إلى سيارة."
+    }
+  },
+  {
+    "id": "practical-019",
+    "source": "builtin",
+    "word": "As far as I know",
+    "arabic": "على حد علمي",
+    "definition": "Qualify a statement based on current knowledge.",
+    "example": "As far as I know, the office is closed.",
+    "examples": [
+      {
+        "en": "As far as I know, the office is closed.",
+        "ar": "على حد علمي، المكتب مغلق."
+      },
+      {
+        "en": "As far as I know, nobody has complained.",
+        "ar": "على حد علمي، لم يشتكِ أحد."
+      }
+    ],
+    "category": "General",
+    "topic": "Clarification",
+    "level": "B2",
+    "curriculumRank": 19,
+    "reviewExample": {
+      "en": "As far as I know, the train leaves at six.",
+      "ar": "على حد علمي، يغادر القطار الساعة السادسة."
+    }
+  },
+  {
+    "id": "practical-021",
+    "source": "builtin",
+    "word": "I think",
+    "arabic": "أعتقد أن",
+    "definition": "Introduce a personal opinion.",
+    "example": "I think this is a good idea.",
+    "examples": [
+      {
+        "en": "I think this is a good idea.",
+        "ar": "أعتقد أن هذه فكرة جيدة."
+      },
+      {
+        "en": "I think we should wait.",
+        "ar": "أعتقد أنه ينبغي أن ننتظر."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "A2",
+    "curriculumRank": 21,
+    "reviewExample": {
+      "en": "I think the store is still open.",
+      "ar": "أعتقد أن المتجر لا يزال مفتوحًا."
+    }
+  },
+  {
+    "id": "practical-022",
+    "source": "builtin",
+    "word": "I agree",
+    "arabic": "أوافق",
+    "definition": "Express the same opinion as someone else.",
+    "example": "I agree with your suggestion.",
+    "examples": [
+      {
+        "en": "I agree with your suggestion.",
+        "ar": "أوافق على اقتراحك."
+      },
+      {
+        "en": "I agree that we need more time.",
+        "ar": "أوافق على أننا بحاجة إلى وقت أكثر."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "A2",
+    "curriculumRank": 22,
+    "reviewExample": {
+      "en": "I agree with most of what you said.",
+      "ar": "أوافق على معظم ما قلته."
+    }
+  },
+  {
+    "id": "practical-023",
+    "source": "builtin",
+    "word": "I'm not sure",
+    "arabic": "لست متأكدًا",
+    "definition": "Express uncertainty about something.",
+    "example": "I'm not sure about the price.",
+    "examples": [
+      {
+        "en": "I'm not sure about the price.",
+        "ar": "لست متأكدًا من السعر."
+      },
+      {
+        "en": "I'm not sure what to do next.",
+        "ar": "لست متأكدًا مما ينبغي فعله لاحقًا."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "A2",
+    "curriculumRank": 23,
+    "reviewExample": {
+      "en": "I'm not sure whether the bus stops here.",
+      "ar": "لست متأكدًا مما إذا كانت الحافلة تتوقف هنا."
+    }
+  },
+  {
+    "id": "practical-024",
+    "source": "builtin",
+    "word": "It depends",
+    "arabic": "يعتمد على الظروف",
+    "definition": "Say that the answer changes with circumstances.",
+    "example": "It depends on the weather.",
+    "examples": [
+      {
+        "en": "It depends on the weather.",
+        "ar": "يعتمد ذلك على الطقس."
+      },
+      {
+        "en": "It depends on how much time we have.",
+        "ar": "يعتمد ذلك على مقدار الوقت المتاح لنا."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B1",
+    "curriculumRank": 24,
+    "reviewExample": {
+      "en": "It depends on the traffic.",
+      "ar": "يعتمد ذلك على حركة المرور."
+    }
+  },
+  {
+    "id": "practical-025",
+    "source": "builtin",
+    "word": "In my opinion",
+    "arabic": "في رأيي",
+    "definition": "Introduce your personal judgment.",
+    "example": "In my opinion, the first option is better.",
+    "examples": [
+      {
+        "en": "In my opinion, the first option is better.",
+        "ar": "في رأيي، الخيار الأول أفضل."
+      },
+      {
+        "en": "In my opinion, we should change the plan.",
+        "ar": "في رأيي، ينبغي أن نغير الخطة."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B1",
+    "curriculumRank": 25,
+    "reviewExample": {
+      "en": "In my opinion, the instructions could be clearer.",
+      "ar": "في رأيي، يمكن أن تكون التعليمات أوضح."
+    }
+  },
+  {
+    "id": "practical-026",
+    "source": "builtin",
+    "word": "I see your point",
+    "arabic": "أتفهم وجهة نظرك",
+    "definition": "Recognize another person's reasoning.",
+    "example": "I see your point, but I disagree.",
+    "examples": [
+      {
+        "en": "I see your point, but I disagree.",
+        "ar": "أتفهم وجهة نظرك، لكنني لا أوافق."
+      },
+      {
+        "en": "I see your point about the cost.",
+        "ar": "أتفهم وجهة نظرك بشأن التكلفة."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B1",
+    "curriculumRank": 26,
+    "reviewExample": {
+      "en": "I see your point about the deadline.",
+      "ar": "أتفهم وجهة نظرك بشأن الموعد النهائي."
+    }
+  },
+  {
+    "id": "practical-027",
+    "source": "builtin",
+    "word": "I'd rather",
+    "arabic": "أفضّل أن",
+    "definition": "Say which option you prefer.",
+    "example": "I'd rather stay at home tonight.",
+    "examples": [
+      {
+        "en": "I'd rather stay at home tonight.",
+        "ar": "أفضل البقاء في المنزل الليلة."
+      },
+      {
+        "en": "I'd rather take the train.",
+        "ar": "أفضل ركوب القطار."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B1",
+    "curriculumRank": 27,
+    "reviewExample": {
+      "en": "I'd rather pay in cash.",
+      "ar": "أفضل الدفع نقدًا."
+    }
+  },
+  {
+    "id": "practical-028",
+    "source": "builtin",
+    "word": "That makes sense",
+    "arabic": "هذا منطقي",
+    "definition": "Show that you understand a reason.",
+    "example": "That makes sense now.",
+    "examples": [
+      {
+        "en": "That makes sense now.",
+        "ar": "أصبح ذلك منطقيًا الآن."
+      },
+      {
+        "en": "That makes sense, given the situation.",
+        "ar": "هذا منطقي بالنظر إلى الوضع."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B1",
+    "curriculumRank": 28,
+    "reviewExample": {
+      "en": "That makes sense if the battery is old.",
+      "ar": "هذا منطقي إذا كانت البطارية قديمة."
+    }
+  },
+  {
+    "id": "practical-029",
+    "source": "builtin",
+    "word": "I beg to differ",
+    "arabic": "أختلف معك في الرأي",
+    "definition": "Politely express a different opinion, often formally.",
+    "example": "I beg to differ on that issue.",
+    "examples": [
+      {
+        "en": "I beg to differ on that issue.",
+        "ar": "أختلف معك في الرأي بشأن تلك المسألة."
+      },
+      {
+        "en": "I beg to differ; the evidence is clear.",
+        "ar": "أختلف معك في الرأي؛ فالأدلة واضحة."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B2",
+    "curriculumRank": 29,
+    "reviewExample": {
+      "en": "I beg to differ with your assessment.",
+      "ar": "أختلف معك في تقييمك."
+    }
+  },
+  {
+    "id": "practical-030",
+    "source": "builtin",
+    "word": "I wouldn't say that",
+    "arabic": "لا أرى أن الوصف دقيق",
+    "definition": "Disagree gently with a claim or description.",
+    "example": "I wouldn't say that it was easy.",
+    "examples": [
+      {
+        "en": "I wouldn't say that it was easy.",
+        "ar": "لا أرى أنه كان سهلًا."
+      },
+      {
+        "en": "I wouldn't say that the plan failed.",
+        "ar": "لا أرى أن الخطة فشلت."
+      }
+    ],
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B2",
+    "curriculumRank": 30,
+    "reviewExample": {
+      "en": "I wouldn't say that the service was terrible.",
+      "ar": "لا أرى أن الخدمة كانت سيئة للغاية."
+    }
+  },
+  {
+    "id": "practical-031",
+    "source": "builtin",
+    "word": "Be in charge of",
+    "arabic": "يكون مسؤولًا عن",
+    "definition": "Have responsibility for a task or group.",
+    "example": "Who will be in charge of the team?",
+    "examples": [
+      {
+        "en": "Who will be in charge of the team?",
+        "ar": "من سيكون مسؤولًا عن الفريق؟"
+      },
+      {
+        "en": "I'll be in charge of the schedule.",
+        "ar": "سأكون مسؤولًا عن الجدول."
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "A2",
+    "curriculumRank": 31,
+    "reviewExample": {
+      "en": "You'll be in charge of training new staff.",
+      "ar": "ستكون مسؤولًا عن تدريب الموظفين الجدد."
+    }
+  },
+  {
+    "id": "practical-032",
+    "source": "builtin",
+    "word": "Follow up",
+    "arabic": "يتابع الأمر",
+    "definition": "Contact someone or act again after an initial step.",
+    "example": "I'll follow up with the client tomorrow.",
+    "examples": [
+      {
+        "en": "I'll follow up with the client tomorrow.",
+        "ar": "سأتابع الأمر مع العميل غدًا."
+      },
+      {
+        "en": "Please follow up on the request.",
+        "ar": "يرجى متابعة الطلب."
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 32,
+    "reviewExample": {
+      "en": "Remember to follow up after the interview.",
+      "ar": "تذكر متابعة الأمر بعد المقابلة."
+    }
+  },
+  {
+    "id": "practical-033",
+    "source": "builtin",
+    "word": "Carry out",
+    "arabic": "ينفّذ",
+    "definition": "Perform a task or plan.",
+    "example": "We need to carry out the inspection.",
+    "examples": [
+      {
+        "en": "We need to carry out the inspection.",
+        "ar": "نحتاج إلى تنفيذ الفحص."
+      },
+      {
+        "en": "The team will carry out the test.",
+        "ar": "سيُجري الفريق الاختبار."
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 33,
+    "reviewExample": {
+      "en": "The technician will carry out routine maintenance.",
+      "ar": "سيُجري الفني الصيانة الدورية."
+    }
+  },
+  {
+    "id": "practical-034",
+    "source": "builtin",
+    "word": "Deal with",
+    "arabic": "يتعامل مع",
+    "definition": "Handle a problem, person or task.",
+    "example": "I have to deal with this complaint.",
+    "examples": [
+      {
+        "en": "I have to deal with this complaint.",
+        "ar": "عليّ التعامل مع هذه الشكوى."
+      },
+      {
+        "en": "How do you deal with pressure at work?",
+        "ar": "كيف تتعامل مع الضغط في العمل؟"
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 34,
+    "reviewExample": {
+      "en": "Who will deal with the delivery problem?",
+      "ar": "من سيتعامل مع مشكلة التوصيل؟"
+    }
+  },
+  {
+    "id": "practical-035",
+    "source": "builtin",
+    "word": "Set up",
+    "arabic": "يُنشئ أو يُجهّز",
+    "definition": "Arrange or prepare something for use.",
+    "example": "Let's set up a meeting.",
+    "examples": [
+      {
+        "en": "Let's set up a meeting.",
+        "ar": "لنرتّب اجتماعًا."
+      },
+      {
+        "en": "Could you set up the new computer?",
+        "ar": "هل يمكنك تجهيز الحاسوب الجديد؟"
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 35,
+    "reviewExample": {
+      "en": "We can set up an account online.",
+      "ar": "يمكننا إنشاء حساب عبر الإنترنت."
+    }
+  },
+  {
+    "id": "practical-036",
+    "source": "builtin",
+    "word": "Take over",
+    "arabic": "يتولى المسؤولية",
+    "definition": "Begin to control or manage something from someone else.",
+    "example": "Can you take over my shift?",
+    "examples": [
+      {
+        "en": "Can you take over my shift?",
+        "ar": "هل يمكنك تولي مناوبتي؟"
+      },
+      {
+        "en": "She will take over the project next month.",
+        "ar": "ستتولى المشروع الشهر المقبل."
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 36,
+    "reviewExample": {
+      "en": "I'll take over when you need a break.",
+      "ar": "سأتولى المسؤولية عندما تحتاج إلى استراحة."
+    }
+  },
+  {
+    "id": "practical-037",
+    "source": "builtin",
+    "word": "Put off",
+    "arabic": "يؤجل",
+    "definition": "Delay something until later.",
+    "example": "We should put off the meeting until Monday.",
+    "examples": [
+      {
+        "en": "We should put off the meeting until Monday.",
+        "ar": "علينا تأجيل الاجتماع إلى الاثنين."
+      },
+      {
+        "en": "Don't put off an important task.",
+        "ar": "لا تؤجل مهمة مهمة."
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 37,
+    "reviewExample": {
+      "en": "They want to put off the decision for a week.",
+      "ar": "يريدون تأجيل القرار أسبوعًا."
+    }
+  },
+  {
+    "id": "practical-038",
+    "source": "builtin",
+    "word": "Keep track of",
+    "arabic": "يتابع أو يسجل",
+    "definition": "Monitor the progress or details of something.",
+    "example": "I use a spreadsheet to keep track of expenses.",
+    "examples": [
+      {
+        "en": "I use a spreadsheet to keep track of expenses.",
+        "ar": "أستخدم جدولًا لمتابعة المصروفات."
+      },
+      {
+        "en": "We need to keep track of every order.",
+        "ar": "نحتاج إلى متابعة كل طلب."
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 38,
+    "reviewExample": {
+      "en": "An app helps me keep track of my study hours.",
+      "ar": "يساعدني تطبيق في متابعة ساعات دراستي."
+    }
+  },
+  {
+    "id": "practical-040",
+    "source": "builtin",
+    "word": "Meet a deadline",
+    "arabic": "يلتزم بالموعد النهائي",
+    "definition": "Finish something by the required time.",
+    "example": "We worked late to meet a deadline.",
+    "examples": [
+      {
+        "en": "We worked late to meet a deadline.",
+        "ar": "عملنا حتى وقت متأخر للالتزام بالموعد النهائي."
+      },
+      {
+        "en": "It's difficult to meet a deadline without enough staff.",
+        "ar": "يصعب الالتزام بالموعد النهائي دون عدد كافٍ من الموظفين."
+      }
+    ],
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B2",
+    "curriculumRank": 40,
+    "reviewExample": {
+      "en": "A clear plan helps us meet a deadline.",
+      "ar": "تساعدنا الخطة الواضحة على الالتزام بالموعد النهائي."
+    }
+  },
+  {
+    "id": "practical-041",
+    "source": "builtin",
+    "word": "Look forward to",
+    "arabic": "يتطلع إلى",
+    "definition": "Feel pleased about something that will happen.",
+    "example": "I look forward to seeing you.",
+    "examples": [
+      {
+        "en": "I look forward to seeing you.",
+        "ar": "أتطلع إلى رؤيتك."
+      },
+      {
+        "en": "We look forward to the holidays.",
+        "ar": "نتطلع إلى الإجازة."
+      }
+    ],
+    "category": "General",
+    "topic": "Feelings",
+    "level": "A2",
+    "curriculumRank": 41,
+    "reviewExample": {
+      "en": "I look forward to working with your team.",
+      "ar": "أتطلع إلى العمل مع فريقك."
+    }
+  },
+  {
+    "id": "practical-042",
+    "source": "builtin",
+    "word": "Feel better",
+    "arabic": "يشعر بتحسن",
+    "definition": "Experience an improvement in health or mood.",
+    "example": "I hope you feel better soon.",
+    "examples": [
+      {
+        "en": "I hope you feel better soon.",
+        "ar": "آمل أن تشعر بتحسن قريبًا."
+      },
+      {
+        "en": "A walk helps me feel better.",
+        "ar": "يساعدني المشي على الشعور بتحسن."
+      }
+    ],
+    "category": "General",
+    "topic": "Feelings",
+    "level": "A2",
+    "curriculumRank": 42,
+    "reviewExample": {
+      "en": "You might feel better after a rest.",
+      "ar": "قد تشعر بتحسن بعد الراحة."
+    }
+  },
+  {
+    "id": "practical-043",
+    "source": "builtin",
+    "word": "Worry about",
+    "arabic": "يقلق بشأن",
+    "definition": "Feel concerned about something.",
+    "example": "Don't worry about the delay.",
+    "examples": [
+      {
+        "en": "Don't worry about the delay.",
+        "ar": "لا تقلق بشأن التأخير."
+      },
+      {
+        "en": "I often worry about my family.",
+        "ar": "غالبًا ما أقلق بشأن عائلتي."
+      }
+    ],
+    "category": "General",
+    "topic": "Feelings",
+    "level": "A2",
+    "curriculumRank": 43,
+    "reviewExample": {
+      "en": "You don't need to worry about the bill.",
+      "ar": "لا داعي للقلق بشأن الفاتورة."
+    }
+  },
+  {
+    "id": "practical-045",
+    "source": "builtin",
+    "word": "Feel left out",
+    "arabic": "يشعر بأنه مستبعد",
+    "definition": "Feel that other people have excluded you.",
+    "example": "I sometimes feel left out at work.",
+    "examples": [
+      {
+        "en": "I sometimes feel left out at work.",
+        "ar": "أشعر أحيانًا بأنني مستبعد في العمل."
+      },
+      {
+        "en": "Nobody should feel left out of the discussion.",
+        "ar": "لا ينبغي أن يشعر أحد بأنه مستبعد من النقاش."
+      }
+    ],
+    "category": "General",
+    "topic": "Feelings",
+    "level": "B1",
+    "curriculumRank": 45,
+    "reviewExample": {
+      "en": "New students sometimes feel left out.",
+      "ar": "يشعر الطلاب الجدد أحيانًا بأنهم مستبعدون."
+    }
+  },
+  {
+    "id": "practical-051",
+    "source": "builtin",
+    "word": "Pick up",
+    "arabic": "يستلم أو يأخذ من مكان",
+    "definition": "Collect a person or thing from a place.",
+    "example": "I'll pick up the package after work.",
+    "examples": [
+      {
+        "en": "I'll pick up the package after work.",
+        "ar": "سأستلم الطرد بعد العمل."
+      },
+      {
+        "en": "Can you pick up the kids from school?",
+        "ar": "هل يمكنك أخذ الأطفال من المدرسة؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "A2",
+    "curriculumRank": 51,
+    "reviewExample": {
+      "en": "I need to pick up my medicine today.",
+      "ar": "أحتاج إلى استلام دوائي اليوم."
+    }
+  },
+  {
+    "id": "practical-052",
+    "source": "builtin",
+    "word": "Drop off",
+    "arabic": "يوصل أو يترك شيئًا في مكان",
+    "definition": "Take someone or something to a destination.",
+    "example": "I'll drop off the keys at your office.",
+    "examples": [
+      {
+        "en": "I'll drop off the keys at your office.",
+        "ar": "سأوصل المفاتيح إلى مكتبك."
+      },
+      {
+        "en": "Can you drop off the children at school?",
+        "ar": "هل يمكنك توصيل الأطفال إلى المدرسة؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "A2",
+    "curriculumRank": 52,
+    "reviewExample": {
+      "en": "I'll drop off the documents on my way home.",
+      "ar": "سأوصل المستندات في طريقي إلى المنزل."
+    }
+  },
+  {
+    "id": "practical-053",
+    "source": "builtin",
+    "word": "Look for",
+    "arabic": "يبحث عن",
+    "definition": "Try to find someone or something.",
+    "example": "I'm going to look for my wallet.",
+    "examples": [
+      {
+        "en": "I'm going to look for my wallet.",
+        "ar": "سأبحث عن محفظتي."
+      },
+      {
+        "en": "We're trying to look for a cheaper hotel.",
+        "ar": "نحاول البحث عن فندق أرخص."
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "A2",
+    "curriculumRank": 53,
+    "reviewExample": {
+      "en": "Let's look for a quieter place.",
+      "ar": "لنبحث عن مكان أهدأ."
+    }
+  },
+  {
+    "id": "practical-054",
+    "source": "builtin",
+    "word": "Look after",
+    "arabic": "يعتني بـ",
+    "definition": "Take care of a person or thing.",
+    "example": "Can you look after my cat?",
+    "examples": [
+      {
+        "en": "Can you look after my cat?",
+        "ar": "هل يمكنك الاعتناء بقطتي؟"
+      },
+      {
+        "en": "I help look after my younger brother.",
+        "ar": "أساعد في رعاية أخي الأصغر."
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "A2",
+    "curriculumRank": 54,
+    "reviewExample": {
+      "en": "Who will look after the plants while we're away?",
+      "ar": "من سيعتني بالنباتات أثناء غيابنا؟"
+    }
+  },
+  {
+    "id": "practical-055",
+    "source": "builtin",
+    "word": "Run out of",
+    "arabic": "ينفد منه",
+    "definition": "Use all of something until none remains.",
+    "example": "We might run out of fuel.",
+    "examples": [
+      {
+        "en": "We might run out of fuel.",
+        "ar": "قد ينفد منا الوقود."
+      },
+      {
+        "en": "Don't run out of time before you submit.",
+        "ar": "لا تدع وقتك ينفد قبل التسليم."
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 55,
+    "reviewExample": {
+      "en": "We could run out of paper before the meeting.",
+      "ar": "قد ينفد منا الورق قبل الاجتماع."
+    }
+  },
+  {
+    "id": "practical-057",
+    "source": "builtin",
+    "word": "Come across",
+    "arabic": "يعثر على مصادفةً",
+    "definition": "Find something by chance.",
+    "example": "You may come across useful tips online.",
+    "examples": [
+      {
+        "en": "You may come across useful tips online.",
+        "ar": "قد تعثر على نصائح مفيدة عبر الإنترنت مصادفةً."
+      },
+      {
+        "en": "I sometimes come across old photos when cleaning.",
+        "ar": "أعثر أحيانًا على صور قديمة عند التنظيف."
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 57,
+    "reviewExample": {
+      "en": "You might come across a good deal online.",
+      "ar": "قد تعثر مصادفةً على عرض جيد عبر الإنترنت."
+    }
+  },
+  {
+    "id": "practical-058",
+    "source": "builtin",
+    "word": "Get around",
+    "arabic": "يتنقل",
+    "definition": "Move from place to place.",
+    "example": "It's easy to get around by bus.",
+    "examples": [
+      {
+        "en": "It's easy to get around by bus.",
+        "ar": "من السهل التنقل بالحافلة."
+      },
+      {
+        "en": "How do you get around the city?",
+        "ar": "كيف تتنقل في المدينة؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 58,
+    "reviewExample": {
+      "en": "It's hard to get around without a car.",
+      "ar": "يصعب التنقل دون سيارة."
+    }
+  },
+  {
+    "id": "practical-059",
+    "source": "builtin",
+    "word": "Get along with",
+    "arabic": "ينسجم مع",
+    "definition": "Have a friendly relationship with someone.",
+    "example": "I get along with my neighbors.",
+    "examples": [
+      {
+        "en": "I get along with my neighbors.",
+        "ar": "أنسجم مع جيراني."
+      },
+      {
+        "en": "Do you get along with your coworkers?",
+        "ar": "هل تنسجم مع زملائك في العمل؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 59,
+    "reviewExample": {
+      "en": "She seems to get along with everyone.",
+      "ar": "يبدو أنها تنسجم مع الجميع."
+    }
+  },
+  {
+    "id": "practical-060",
+    "source": "builtin",
+    "word": "Show up",
+    "arabic": "يحضر أو يظهر",
+    "definition": "Arrive at a place, especially expected or unexpected.",
+    "example": "Please show up on time.",
+    "examples": [
+      {
+        "en": "Please show up on time.",
+        "ar": "يرجى الحضور في الوقت المحدد."
+      },
+      {
+        "en": "He didn't show up for the interview.",
+        "ar": "لم يحضر للمقابلة."
+      }
+    ],
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 60,
+    "reviewExample": {
+      "en": "Only three people managed to show up.",
+      "ar": "لم يتمكن من الحضور سوى ثلاثة أشخاص."
+    }
+  },
+  {
+    "id": "practical-061",
+    "source": "builtin",
+    "word": "Work out",
+    "arabic": "يجد حلًا أو يتدبر الأمر",
+    "definition": "Find a solution to a problem.",
+    "example": "We can work out a solution together.",
+    "examples": [
+      {
+        "en": "We can work out a solution together.",
+        "ar": "يمكننا إيجاد حل معًا."
+      },
+      {
+        "en": "Let's work out how to pay for it.",
+        "ar": "لنتدبر كيفية دفع ثمنه."
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "A2",
+    "curriculumRank": 61,
+    "reviewExample": {
+      "en": "Let's work out a fair price.",
+      "ar": "لنتفق على سعر عادل."
+    }
+  },
+  {
+    "id": "practical-062",
+    "source": "builtin",
+    "word": "Sort out",
+    "arabic": "يحل أو يرتّب",
+    "definition": "Resolve a problem or organize a situation.",
+    "example": "I'll sort out the booking problem.",
+    "examples": [
+      {
+        "en": "I'll sort out the booking problem.",
+        "ar": "سأحل مشكلة الحجز."
+      },
+      {
+        "en": "We need to sort out our finances.",
+        "ar": "نحتاج إلى ترتيب أمورنا المالية."
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "B1",
+    "curriculumRank": 62,
+    "reviewExample": {
+      "en": "Can you sort out the paperwork today?",
+      "ar": "هل يمكنك ترتيب الأوراق اليوم؟"
+    }
+  },
+  {
+    "id": "practical-064",
+    "source": "builtin",
+    "word": "Go wrong",
+    "arabic": "تسوء الأمور",
+    "definition": "Fail to happen as planned.",
+    "example": "What could go wrong?",
+    "examples": [
+      {
+        "en": "What could go wrong?",
+        "ar": "ما الذي قد يسوء؟"
+      },
+      {
+        "en": "Don't panic if things go wrong.",
+        "ar": "لا تذعر إذا ساءت الأمور."
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "B1",
+    "curriculumRank": 64,
+    "reviewExample": {
+      "en": "Tell me straight away if anything should go wrong.",
+      "ar": "أخبرني فورًا إذا حدث أي خلل."
+    }
+  },
+  {
+    "id": "practical-065",
+    "source": "builtin",
+    "word": "Make up for",
+    "arabic": "يعوّض عن",
+    "definition": "Do something to compensate for a loss or mistake.",
+    "example": "I'll make up for the lost time.",
+    "examples": [
+      {
+        "en": "I'll make up for the lost time.",
+        "ar": "سأعوّض عن الوقت الضائع."
+      },
+      {
+        "en": "A discount won't make up for poor service.",
+        "ar": "لن يعوض الخصم عن سوء الخدمة."
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "B1",
+    "curriculumRank": 65,
+    "reviewExample": {
+      "en": "I'll make up for missing yesterday's practice.",
+      "ar": "سأعوض عن تفويت تدريب الأمس."
+    }
+  },
+  {
+    "id": "practical-066",
+    "source": "builtin",
+    "word": "Give it a try",
+    "arabic": "جرّبه",
+    "definition": "Try something to see if it works.",
+    "example": "Why not give it a try?",
+    "examples": [
+      {
+        "en": "Why not give it a try?",
+        "ar": "لماذا لا تجربه؟"
+      },
+      {
+        "en": "I'll give it a try tomorrow.",
+        "ar": "سأجربه غدًا."
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "B1",
+    "curriculumRank": 66,
+    "reviewExample": {
+      "en": "If you've never cooked it, give it a try.",
+      "ar": "إذا لم تطهه من قبل، فجربه."
+    }
+  },
+  {
+    "id": "practical-067",
+    "source": "builtin",
+    "word": "Rule out",
+    "arabic": "يستبعد احتمالًا",
+    "definition": "Decide that something is not a possibility.",
+    "example": "We can't rule out a technical fault.",
+    "examples": [
+      {
+        "en": "We can't rule out a technical fault.",
+        "ar": "لا يمكننا استبعاد وجود عطل فني."
+      },
+      {
+        "en": "The doctor wants to rule out an infection.",
+        "ar": "يريد الطبيب استبعاد احتمال وجود عدوى."
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 67,
+    "reviewExample": {
+      "en": "We should rule out simple causes first.",
+      "ar": "علينا استبعاد الأسباب البسيطة أولًا."
+    }
+  },
+  {
+    "id": "practical-068",
+    "source": "builtin",
+    "word": "Get rid of",
+    "arabic": "يتخلص من",
+    "definition": "Remove something unwanted.",
+    "example": "We need to get rid of these old files.",
+    "examples": [
+      {
+        "en": "We need to get rid of these old files.",
+        "ar": "نحتاج إلى التخلص من هذه الملفات القديمة."
+      },
+      {
+        "en": "How can I get rid of this stain?",
+        "ar": "كيف يمكنني التخلص من هذه البقعة؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 68,
+    "reviewExample": {
+      "en": "I want to get rid of unnecessary apps.",
+      "ar": "أريد التخلص من التطبيقات غير الضرورية."
+    }
+  },
+  {
+    "id": "practical-069",
+    "source": "builtin",
+    "word": "Come up with",
+    "arabic": "يبتكر أو يتوصل إلى",
+    "definition": "Think of an idea, answer or plan.",
+    "example": "Can you come up with a better idea?",
+    "examples": [
+      {
+        "en": "Can you come up with a better idea?",
+        "ar": "هل يمكنك التوصل إلى فكرة أفضل؟"
+      },
+      {
+        "en": "We need to come up with a backup plan.",
+        "ar": "نحتاج إلى التوصل إلى خطة بديلة."
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 69,
+    "reviewExample": {
+      "en": "Everyone had to come up with one suggestion.",
+      "ar": "كان على كل شخص التوصل إلى اقتراح واحد."
+    }
+  },
+  {
+    "id": "practical-070",
+    "source": "builtin",
+    "word": "Make do with",
+    "arabic": "يدبّر أموره بما هو متاح",
+    "definition": "Manage with something less than ideal.",
+    "example": "We'll have to make do with what we have.",
+    "examples": [
+      {
+        "en": "We'll have to make do with what we have.",
+        "ar": "علينا تدبير أمورنا بما لدينا."
+      },
+      {
+        "en": "I can make do with an older laptop.",
+        "ar": "يمكنني تدبير أموري بحاسوب محمول أقدم."
+      }
+    ],
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 70,
+    "reviewExample": {
+      "en": "We can make do with two chairs for now.",
+      "ar": "يمكننا تدبير أمورنا بكرسيين حاليًا."
+    }
+  },
+  {
+    "id": "practical-071",
+    "source": "builtin",
+    "word": "By the way",
+    "arabic": "بالمناسبة",
+    "definition": "Introduce a related or new topic.",
+    "example": "By the way, I saw your brother yesterday.",
+    "examples": [
+      {
+        "en": "By the way, I saw your brother yesterday.",
+        "ar": "بالمناسبة، رأيت أخاك أمس."
+      },
+      {
+        "en": "By the way, when does the meeting start?",
+        "ar": "بالمناسبة، متى يبدأ الاجتماع؟"
+      }
+    ],
+    "category": "General",
+    "topic": "Conversation",
+    "level": "A2",
+    "curriculumRank": 71,
+    "reviewExample": {
+      "en": "By the way, your package arrived this morning.",
+      "ar": "بالمناسبة، وصل طردك هذا الصباح."
+    }
+  },
+  {
+    "id": "practical-072",
+    "source": "builtin",
+    "word": "Of course",
+    "arabic": "بالطبع",
+    "definition": "Show agreement or willingness.",
+    "example": "Of course, you can borrow my pen.",
+    "examples": [
+      {
+        "en": "Of course, you can borrow my pen.",
+        "ar": "بالطبع، يمكنك استعارة قلمي."
+      },
+      {
+        "en": "Of course, I'll help you.",
+        "ar": "بالطبع، سأساعدك."
+      }
+    ],
+    "category": "General",
+    "topic": "Conversation",
+    "level": "A2",
+    "curriculumRank": 72,
+    "reviewExample": {
+      "en": "Of course, the receipt is included.",
+      "ar": "بالطبع، الإيصال مشمول."
+    }
+  },
+  {
+    "id": "practical-073",
+    "source": "builtin",
+    "word": "Never mind",
+    "arabic": "لا بأس أو انس الأمر",
+    "definition": "Tell someone not to worry about something.",
+    "example": "Never mind, I've found my keys.",
+    "examples": [
+      {
+        "en": "Never mind, I've found my keys.",
+        "ar": "لا بأس، وجدت مفاتيحي."
+      },
+      {
+        "en": "Never mind, we can try again later.",
+        "ar": "لا بأس، يمكننا المحاولة لاحقًا."
+      }
+    ],
+    "category": "General",
+    "topic": "Conversation",
+    "level": "A2",
+    "curriculumRank": 73,
+    "reviewExample": {
+      "en": "Never mind, I'll take a different route.",
+      "ar": "لا بأس، سأسلك طريقًا آخر."
+    }
+  },
+  {
+    "id": "practical-074",
+    "source": "builtin",
+    "word": "Fair enough",
+    "arabic": "مقبول أو كلام معقول",
+    "definition": "Accept someone's reason or decision.",
+    "example": "Fair enough, let's wait until tomorrow.",
+    "examples": [
+      {
+        "en": "Fair enough, let's wait until tomorrow.",
+        "ar": "مقبول، لننتظر إلى الغد."
+      },
+      {
+        "en": "Fair enough, I understand why you're busy.",
+        "ar": "كلام معقول، أتفهم سبب انشغالك."
+      }
+    ],
+    "category": "General",
+    "topic": "Conversation",
+    "level": "B1",
+    "curriculumRank": 74,
+    "reviewExample": {
+      "en": "Fair enough, you can decide later.",
+      "ar": "مقبول، يمكنك اتخاذ القرار لاحقًا."
+    }
+  },
+  {
+    "id": "practical-075",
+    "source": "builtin",
+    "word": "No wonder",
+    "arabic": "لا عجب",
+    "definition": "Say that something is unsurprising once explained.",
+    "example": "No wonder you're tired.",
+    "examples": [
+      {
+        "en": "No wonder you're tired.",
+        "ar": "لا عجب أنك متعب."
+      },
+      {
+        "en": "No wonder the shop is empty; it's closed.",
+        "ar": "لا عجب أن المتجر خالٍ؛ فهو مغلق."
+      }
+    ],
+    "category": "General",
+    "topic": "Conversation",
+    "level": "B1",
+    "curriculumRank": 75,
+    "reviewExample": {
+      "en": "No wonder the battery is dead; the lights were on.",
+      "ar": "لا عجب أن البطارية فارغة؛ فقد كانت الأضواء مضاءة."
+    }
+  },
+  {
+    "id": "practical-076",
+    "source": "builtin",
+    "word": "As soon as",
+    "arabic": "بمجرد أن",
+    "definition": "Indicate that something happens immediately after another event.",
+    "example": "Call me as soon as you arrive.",
+    "examples": [
+      {
+        "en": "Call me as soon as you arrive.",
+        "ar": "اتصل بي بمجرد وصولك."
+      },
+      {
+        "en": "I'll reply as soon as I can.",
+        "ar": "سأرد بمجرد أن أتمكن من ذلك."
+      }
+    ],
+    "category": "General",
+    "topic": "Conversation",
+    "level": "B1",
+    "curriculumRank": 76,
+    "reviewExample": {
+      "en": "I'll start as soon as the materials arrive.",
+      "ar": "سأبدأ بمجرد وصول المواد."
+    }
+  },
+  {
+    "id": "practical-077",
+    "source": "builtin",
+    "word": "In case",
+    "arabic": "تحسبًا لـ",
+    "definition": "Prepare for something that might happen.",
+    "example": "Take an umbrella in case it rains.",
+    "examples": [
+      {
+        "en": "Take an umbrella in case it rains.",
+        "ar": "خذ مظلة تحسبًا لهطول المطر."
+      },
+      {
+        "en": "Save a copy in case the file gets lost.",
+        "ar": "احفظ نسخة تحسبًا لضياع الملف."
+      }
+    ],
+    "category": "General",
+    "topic": "Conversation",
+    "level": "B1",
+    "curriculumRank": 77,
+    "reviewExample": {
+      "en": "Bring some cash in case the card reader fails.",
+      "ar": "أحضر بعض النقد تحسبًا لتعطل قارئ البطاقات."
+    }
+  },
+  {
+    "id": "practical-081",
+    "source": "builtin",
+    "word": "Be able to",
+    "arabic": "يستطيع",
+    "definition": "Have the ability or opportunity to do something.",
+    "example": "Will you be able to join us?",
+    "examples": [
+      {
+        "en": "Will you be able to join us?",
+        "ar": "هل ستتمكن من الانضمام إلينا؟"
+      },
+      {
+        "en": "I hope to be able to drive soon.",
+        "ar": "آمل أن أتمكن من القيادة قريبًا."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "A2",
+    "curriculumRank": 81,
+    "reviewExample": {
+      "en": "I may not be able to attend the meeting.",
+      "ar": "قد لا أتمكن من حضور الاجتماع."
+    }
+  },
+  {
+    "id": "practical-082",
+    "source": "builtin",
+    "word": "Have to",
+    "arabic": "يجب أن",
+    "definition": "Express an obligation or necessity.",
+    "example": "I have to leave early today.",
+    "examples": [
+      {
+        "en": "I have to leave early today.",
+        "ar": "يجب أن أغادر مبكرًا اليوم."
+      },
+      {
+        "en": "We have to finish this before lunch.",
+        "ar": "علينا إنهاء هذا قبل الغداء."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "A2",
+    "curriculumRank": 82,
+    "reviewExample": {
+      "en": "You'll have to show your ID.",
+      "ar": "سيتعين عليك إظهار هويتك."
+    }
+  },
+  {
+    "id": "practical-083",
+    "source": "builtin",
+    "word": "Take your time",
+    "arabic": "خذ وقتك",
+    "definition": "Tell someone there is no need to rush.",
+    "example": "Take your time with the form.",
+    "examples": [
+      {
+        "en": "Take your time with the form.",
+        "ar": "خذ وقتك في تعبئة النموذج."
+      },
+      {
+        "en": "Take your time; the shop is still open.",
+        "ar": "خذ وقتك؛ المتجر لا يزال مفتوحًا."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "A2",
+    "curriculumRank": 83,
+    "reviewExample": {
+      "en": "Take your time and read every question.",
+      "ar": "خذ وقتك واقرأ كل سؤال."
+    }
+  },
+  {
+    "id": "practical-084",
+    "source": "builtin",
+    "word": "Make time for",
+    "arabic": "يخصص وقتًا لـ",
+    "definition": "Arrange time for something despite being busy.",
+    "example": "I try to make time for exercise.",
+    "examples": [
+      {
+        "en": "I try to make time for exercise.",
+        "ar": "أحاول تخصيص وقت لممارسة الرياضة."
+      },
+      {
+        "en": "We should make time for our friends.",
+        "ar": "ينبغي أن نخصص وقتًا لأصدقائنا."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 84,
+    "reviewExample": {
+      "en": "She always tries to make time for reading.",
+      "ar": "تحاول دائمًا تخصيص وقت للقراءة."
+    }
+  },
+  {
+    "id": "practical-085",
+    "source": "builtin",
+    "word": "Stick to",
+    "arabic": "يلتزم بـ",
+    "definition": "Continue following a plan, rule or decision.",
+    "example": "Let's stick to the original plan.",
+    "examples": [
+      {
+        "en": "Let's stick to the original plan.",
+        "ar": "لنلتزم بالخطة الأصلية."
+      },
+      {
+        "en": "It's hard to stick to a strict budget.",
+        "ar": "يصعب الالتزام بميزانية صارمة."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 85,
+    "reviewExample": {
+      "en": "Try to stick to your weekly goals.",
+      "ar": "حاول الالتزام بأهدافك الأسبوعية."
+    }
+  },
+  {
+    "id": "practical-086",
+    "source": "builtin",
+    "word": "Keep in mind",
+    "arabic": "يضع في الحسبان",
+    "definition": "Remember something important when making a decision.",
+    "example": "Keep in mind that it may rain.",
+    "examples": [
+      {
+        "en": "Keep in mind that it may rain.",
+        "ar": "ضع في حسبانك احتمال هطول المطر."
+      },
+      {
+        "en": "Keep in mind the cost of maintenance.",
+        "ar": "ضع تكلفة الصيانة في الحسبان."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 86,
+    "reviewExample": {
+      "en": "Keep in mind that the store closes early.",
+      "ar": "ضع في الحسبان أن المتجر يغلق مبكرًا."
+    }
+  },
+  {
+    "id": "practical-087",
+    "source": "builtin",
+    "word": "Check in with",
+    "arabic": "يتواصل للاطمئنان أو المتابعة",
+    "definition": "Contact someone to see how they are or how work is going.",
+    "example": "I'll check in with you tomorrow.",
+    "examples": [
+      {
+        "en": "I'll check in with you tomorrow.",
+        "ar": "سأتواصل معك غدًا للاطمئنان عليك."
+      },
+      {
+        "en": "Please check in with the team this afternoon.",
+        "ar": "يرجى التواصل مع الفريق بعد الظهر للمتابعة."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 87,
+    "reviewExample": {
+      "en": "Could you check in with the client next week?",
+      "ar": "هل يمكنك التواصل مع العميل للمتابعة الأسبوع المقبل؟"
+    }
+  },
+  {
+    "id": "practical-088",
+    "source": "builtin",
+    "word": "Take into account",
+    "arabic": "يأخذ في الاعتبار",
+    "definition": "Consider a fact when making a decision.",
+    "example": "We should take into account the travel time.",
+    "examples": [
+      {
+        "en": "We should take into account the travel time.",
+        "ar": "علينا أخذ مدة السفر في الاعتبار."
+      },
+      {
+        "en": "The price doesn't take into account delivery costs.",
+        "ar": "السعر لا يأخذ تكاليف التوصيل في الاعتبار."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "B2",
+    "curriculumRank": 88,
+    "reviewExample": {
+      "en": "We must take into account the needs of new users.",
+      "ar": "علينا أخذ احتياجات المستخدمين الجدد في الاعتبار."
+    }
+  },
+  {
+    "id": "practical-090",
+    "source": "builtin",
+    "word": "Ahead of schedule",
+    "arabic": "قبل الموعد المحدد",
+    "definition": "Earlier than the planned time.",
+    "example": "We finished ahead of schedule.",
+    "examples": [
+      {
+        "en": "We finished ahead of schedule.",
+        "ar": "أنهينا العمل قبل الموعد المحدد."
+      },
+      {
+        "en": "The delivery arrived ahead of schedule.",
+        "ar": "وصلت الشحنة قبل الموعد المحدد."
+      }
+    ],
+    "category": "General",
+    "topic": "Planning",
+    "level": "B2",
+    "curriculumRank": 90,
+    "reviewExample": {
+      "en": "The repairs were completed ahead of schedule.",
+      "ar": "اكتملت الإصلاحات قبل الموعد المحدد."
+    }
+  },
+  {
+    "id": "practical-100",
+    "source": "builtin",
+    "word": "Actually",
+    "arabic": "في الواقع",
+    "definition": "Introduce a correction or surprising fact.",
+    "example": "Actually, I live near here.",
+    "examples": [
+      {
+        "en": "Actually, I live near here.",
+        "ar": "في الواقع، أسكن بالقرب من هنا."
+      },
+      {
+        "en": "Actually, the shop closes at eight.",
+        "ar": "في الواقع، يغلق المتجر الساعة الثامنة."
+      }
+    ],
+    "reviewExample": {
+      "en": "Actually, I've already paid.",
+      "ar": "في الواقع، لقد دفعت بالفعل."
+    },
+    "category": "General",
+    "topic": "Conversation",
+    "level": "A2",
+    "curriculumRank": 100
+  },
+  {
+    "id": "practical-101",
+    "source": "builtin",
+    "word": "Anyway",
+    "arabic": "على أي حال",
+    "definition": "Return to a topic or move the conversation on.",
+    "example": "Anyway, let's get started.",
+    "examples": [
+      {
+        "en": "Anyway, let's get started.",
+        "ar": "على أي حال، لنبدأ."
+      },
+      {
+        "en": "Anyway, it was nice seeing you.",
+        "ar": "على أي حال، سُررت برؤيتك."
+      }
+    ],
+    "reviewExample": {
+      "en": "Anyway, I'll call you tomorrow.",
+      "ar": "على أي حال، سأتصل بك غدًا."
+    },
+    "category": "General",
+    "topic": "Conversation",
+    "level": "A2",
+    "curriculumRank": 101
+  },
+  {
+    "id": "practical-102",
+    "source": "builtin",
+    "word": "Sounds good",
+    "arabic": "يبدو جيدًا أو مناسبًا",
+    "definition": "Accept a suggestion informally.",
+    "example": "Sounds good, see you at six.",
+    "examples": [
+      {
+        "en": "Sounds good, see you at six.",
+        "ar": "يبدو مناسبًا، أراك الساعة السادسة."
+      },
+      {
+        "en": "Sounds good to me.",
+        "ar": "يبدو جيدًا بالنسبة لي."
+      }
+    ],
+    "reviewExample": {
+      "en": "Sounds good, let's meet there.",
+      "ar": "مناسب، لنلتقِ هناك."
+    },
+    "category": "General",
+    "topic": "Conversation",
+    "level": "A2",
+    "curriculumRank": 102
+  },
+  {
+    "id": "practical-103",
+    "source": "builtin",
+    "word": "No problem",
+    "arabic": "لا مشكلة",
+    "definition": "Reassure someone that a request or issue is fine.",
+    "example": "No problem, I'll wait.",
+    "examples": [
+      {
+        "en": "No problem, I'll wait.",
+        "ar": "لا مشكلة، سأنتظر."
+      },
+      {
+        "en": "No problem, you can use mine.",
+        "ar": "لا مشكلة، يمكنك استخدام ما لدي."
+      }
+    ],
+    "reviewExample": {
+      "en": "No problem, I can come later.",
+      "ar": "لا مشكلة، يمكنني الحضور لاحقًا."
+    },
+    "category": "General",
+    "topic": "Conversation",
+    "level": "A2",
+    "curriculumRank": 103
+  },
+  {
+    "id": "practical-104",
+    "source": "builtin",
+    "word": "Go ahead",
+    "arabic": "تفضل أو ابدأ",
+    "definition": "Give permission to do something.",
+    "example": "Go ahead and ask your question.",
+    "examples": [
+      {
+        "en": "Go ahead and ask your question.",
+        "ar": "تفضل واطرح سؤالك."
+      },
+      {
+        "en": "You can go ahead without me.",
+        "ar": "يمكنكم البدء من دوني."
+      }
+    ],
+    "reviewExample": {
+      "en": "Go ahead, take a seat.",
+      "ar": "تفضل، اجلس."
+    },
+    "category": "General",
+    "topic": "Conversation",
+    "level": "B1",
+    "curriculumRank": 104
+  },
+  {
+    "id": "practical-105",
+    "source": "builtin",
+    "word": "Hang on",
+    "arabic": "انتظر لحظة",
+    "definition": "Ask someone to wait briefly.",
+    "example": "Hang on, I need my bag.",
+    "examples": [
+      {
+        "en": "Hang on, I need my bag.",
+        "ar": "انتظر لحظة، أحتاج إلى حقيبتي."
+      },
+      {
+        "en": "Could you hang on a second?",
+        "ar": "هل يمكنك الانتظار لحظة؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "Hang on, I'll check the message.",
+      "ar": "انتظر لحظة، سأتحقق من الرسالة."
+    },
+    "category": "General",
+    "topic": "Conversation",
+    "level": "B1",
+    "curriculumRank": 105
+  },
+  {
+    "id": "practical-106",
+    "source": "builtin",
+    "word": "Catch up",
+    "arabic": "يتبادل الأخبار أو يلحق بما فاته",
+    "definition": "Talk after a gap or reach the same level.",
+    "example": "Let's catch up over coffee.",
+    "examples": [
+      {
+        "en": "Let's catch up over coffee.",
+        "ar": "لنتبادل الأخبار أثناء شرب القهوة."
+      },
+      {
+        "en": "I need to catch up on my emails.",
+        "ar": "أحتاج إلى متابعة الرسائل التي فاتتني."
+      }
+    ],
+    "reviewExample": {
+      "en": "Can we catch up this weekend?",
+      "ar": "هل يمكننا اللقاء وتبادل الأخبار في عطلة نهاية الأسبوع؟"
+    },
+    "category": "General",
+    "topic": "Conversation",
+    "level": "B1",
+    "curriculumRank": 106
+  },
+  {
+    "id": "practical-107",
+    "source": "builtin",
+    "word": "Keep in touch",
+    "arabic": "يبقى على تواصل",
+    "definition": "Continue contacting someone.",
+    "example": "Let's keep in touch after the course.",
+    "examples": [
+      {
+        "en": "Let's keep in touch after the course.",
+        "ar": "لنبقَ على تواصل بعد الدورة."
+      },
+      {
+        "en": "I try to keep in touch with old friends.",
+        "ar": "أحاول البقاء على تواصل مع أصدقاء قدامى."
+      }
+    ],
+    "reviewExample": {
+      "en": "We should keep in touch while you're away.",
+      "ar": "ينبغي أن نبقى على تواصل أثناء غيابك."
+    },
+    "category": "General",
+    "topic": "Conversation",
+    "level": "B1",
+    "curriculumRank": 107
+  },
+  {
+    "id": "practical-110",
+    "source": "builtin",
+    "word": "Can I help",
+    "arabic": "هل يمكنني المساعدة",
+    "definition": "Offer assistance.",
+    "example": "Can I help you with those bags?",
+    "examples": [
+      {
+        "en": "Can I help you with those bags?",
+        "ar": "هل يمكنني مساعدتك في حمل تلك الحقائب؟"
+      },
+      {
+        "en": "Can I help with the cooking?",
+        "ar": "هل يمكنني المساعدة في الطهي؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "Can I help you find your seat?",
+      "ar": "هل يمكنني مساعدتك في العثور على مقعدك؟"
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "A2",
+    "curriculumRank": 110
+  },
+  {
+    "id": "practical-111",
+    "source": "builtin",
+    "word": "Can you tell me",
+    "arabic": "هل يمكنك إخباري",
+    "definition": "Ask someone for information.",
+    "example": "Can you tell me the time?",
+    "examples": [
+      {
+        "en": "Can you tell me the time?",
+        "ar": "هل يمكنك إخباري بالوقت؟"
+      },
+      {
+        "en": "Can you tell me where the station is?",
+        "ar": "هل يمكنك إخباري بمكان المحطة؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "Can you tell me how much it costs?",
+      "ar": "هل يمكنك إخباري بتكلفته؟"
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "A2",
+    "curriculumRank": 111
+  },
+  {
+    "id": "practical-112",
+    "source": "builtin",
+    "word": "Do you have",
+    "arabic": "هل لديك",
+    "definition": "Ask whether someone possesses or provides something.",
+    "example": "Do you have a pen?",
+    "examples": [
+      {
+        "en": "Do you have a pen?",
+        "ar": "هل لديك قلم؟"
+      },
+      {
+        "en": "Do you have a table for two?",
+        "ar": "هل لديكم طاولة لشخصين؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "Do you have this in black?",
+      "ar": "هل لديكم هذا باللون الأسود؟"
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "A2",
+    "curriculumRank": 112
+  },
+  {
+    "id": "practical-113",
+    "source": "builtin",
+    "word": "Would it be possible",
+    "arabic": "هل من الممكن",
+    "definition": "Make a polite, tentative request.",
+    "example": "Would it be possible to change the date?",
+    "examples": [
+      {
+        "en": "Would it be possible to change the date?",
+        "ar": "هل من الممكن تغيير التاريخ؟"
+      },
+      {
+        "en": "Would it be possible to get a refund?",
+        "ar": "هل من الممكن استرداد المبلغ؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "Would it be possible to speak privately?",
+      "ar": "هل من الممكن التحدث على انفراد؟"
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 113
+  },
+  {
+    "id": "practical-114",
+    "source": "builtin",
+    "word": "Let me check",
+    "arabic": "دعني أتحقق",
+    "definition": "Ask for a short time to verify something.",
+    "example": "Let me check the schedule.",
+    "examples": [
+      {
+        "en": "Let me check the schedule.",
+        "ar": "دعني أتحقق من الجدول."
+      },
+      {
+        "en": "Let me check if it's available.",
+        "ar": "دعني أتحقق مما إذا كان متاحًا."
+      }
+    ],
+    "reviewExample": {
+      "en": "Let me check the address first.",
+      "ar": "دعني أتحقق من العنوان أولًا."
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 114
+  },
+  {
+    "id": "practical-115",
+    "source": "builtin",
+    "word": "Help yourself",
+    "arabic": "تفضل وخذ ما تريد",
+    "definition": "Invite someone to take or use something.",
+    "example": "Help yourself to some fruit.",
+    "examples": [
+      {
+        "en": "Help yourself to some fruit.",
+        "ar": "تفضل وخذ بعض الفاكهة."
+      },
+      {
+        "en": "Help yourself to any of the books.",
+        "ar": "تفضل وخذ أيًا من الكتب."
+      }
+    ],
+    "reviewExample": {
+      "en": "Help yourself to more coffee.",
+      "ar": "تفضل وخذ مزيدًا من القهوة."
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 115
+  },
+  {
+    "id": "practical-116",
+    "source": "builtin",
+    "word": "I'll take care of it",
+    "arabic": "سأتولى الأمر",
+    "definition": "Offer to handle a task or problem.",
+    "example": "Don't worry, I'll take care of it.",
+    "examples": [
+      {
+        "en": "Don't worry, I'll take care of it.",
+        "ar": "لا تقلق، سأتولى الأمر."
+      },
+      {
+        "en": "Leave the payment to me; I'll take care of it.",
+        "ar": "اترك الدفع لي؛ سأتولى الأمر."
+      }
+    ],
+    "reviewExample": {
+      "en": "If there's a problem, I'll take care of it.",
+      "ar": "إذا حدثت مشكلة، فسأتولى أمرها."
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "B1",
+    "curriculumRank": 116
+  },
+  {
+    "id": "practical-117",
+    "source": "builtin",
+    "word": "I was wondering if",
+    "arabic": "كنت أتساءل إن كان",
+    "definition": "Introduce a polite indirect request.",
+    "example": "I was wondering if you could help.",
+    "examples": [
+      {
+        "en": "I was wondering if you could help.",
+        "ar": "كنت أتساءل إن كان بإمكانك المساعدة."
+      },
+      {
+        "en": "I was wondering if the room is free.",
+        "ar": "كنت أتساءل إن كانت الغرفة متاحة."
+      }
+    ],
+    "reviewExample": {
+      "en": "I was wondering if we could reschedule.",
+      "ar": "كنت أتساءل إن كان بإمكاننا إعادة تحديد الموعد."
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "B2",
+    "curriculumRank": 117
+  },
+  {
+    "id": "practical-118",
+    "source": "builtin",
+    "word": "Get in touch with",
+    "arabic": "يتواصل مع",
+    "definition": "Contact a person or organization.",
+    "example": "I'll get in touch with the supplier.",
+    "examples": [
+      {
+        "en": "I'll get in touch with the supplier.",
+        "ar": "سأتواصل مع المورد."
+      },
+      {
+        "en": "Please get in touch with customer service.",
+        "ar": "يرجى التواصل مع خدمة العملاء."
+      }
+    ],
+    "reviewExample": {
+      "en": "I need to get in touch with my old teacher.",
+      "ar": "أحتاج إلى التواصل مع معلمي السابق."
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "B2",
+    "curriculumRank": 118
+  },
+  {
+    "id": "practical-119",
+    "source": "builtin",
+    "word": "Make an exception",
+    "arabic": "يصنع استثناءً",
+    "definition": "Allow something despite a usual rule.",
+    "example": "Could you make an exception this time?",
+    "examples": [
+      {
+        "en": "Could you make an exception this time?",
+        "ar": "هل يمكنك إجراء استثناء هذه المرة؟"
+      },
+      {
+        "en": "We can't make an exception for every request.",
+        "ar": "لا يمكننا إجراء استثناء لكل طلب."
+      }
+    ],
+    "reviewExample": {
+      "en": "The manager may make an exception for urgent cases.",
+      "ar": "قد يجري المدير استثناءً للحالات العاجلة."
+    },
+    "category": "General",
+    "topic": "Requests",
+    "level": "B2",
+    "curriculumRank": 119
+  },
+  {
+    "id": "practical-120",
+    "source": "builtin",
+    "word": "Fill out",
+    "arabic": "يعبئ نموذجًا",
+    "definition": "Complete a form with information.",
+    "example": "Please fill out this application.",
+    "examples": [
+      {
+        "en": "Please fill out this application.",
+        "ar": "يرجى تعبئة هذا الطلب."
+      },
+      {
+        "en": "You need to fill out a form online.",
+        "ar": "عليك تعبئة نموذج عبر الإنترنت."
+      }
+    ],
+    "reviewExample": {
+      "en": "Don't forget to fill out the survey.",
+      "ar": "لا تنس تعبئة الاستبيان."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "A2",
+    "curriculumRank": 120
+  },
+  {
+    "id": "practical-121",
+    "source": "builtin",
+    "word": "Sign in",
+    "arabic": "يسجل الدخول",
+    "definition": "Enter your account or record your arrival.",
+    "example": "You need to sign in first.",
+    "examples": [
+      {
+        "en": "You need to sign in first.",
+        "ar": "عليك تسجيل الدخول أولًا."
+      },
+      {
+        "en": "Please sign in at reception.",
+        "ar": "يرجى تسجيل الحضور عند الاستقبال."
+      }
+    ],
+    "reviewExample": {
+      "en": "I can't sign in to my account.",
+      "ar": "لا أستطيع تسجيل الدخول إلى حسابي."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "A2",
+    "curriculumRank": 121
+  },
+  {
+    "id": "practical-122",
+    "source": "builtin",
+    "word": "Sign up",
+    "arabic": "يسجل أو يشترك",
+    "definition": "Register for a service or activity.",
+    "example": "You can sign up for the course.",
+    "examples": [
+      {
+        "en": "You can sign up for the course.",
+        "ar": "يمكنك التسجيل في الدورة."
+      },
+      {
+        "en": "I'd like to sign up for the newsletter.",
+        "ar": "أود الاشتراك في النشرة البريدية."
+      }
+    ],
+    "reviewExample": {
+      "en": "Don't forget to sign up before Friday.",
+      "ar": "لا تنس التسجيل قبل الجمعة."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "A2",
+    "curriculumRank": 122
+  },
+  {
+    "id": "practical-123",
+    "source": "builtin",
+    "word": "Hand in",
+    "arabic": "يسلم",
+    "definition": "Submit work or documents.",
+    "example": "You must hand in the report tomorrow.",
+    "examples": [
+      {
+        "en": "You must hand in the report tomorrow.",
+        "ar": "يجب تسليم التقرير غدًا."
+      },
+      {
+        "en": "Please hand in your ID at the desk.",
+        "ar": "يرجى تسليم هويتك عند المكتب."
+      }
+    ],
+    "reviewExample": {
+      "en": "I'll hand in the assignment this afternoon.",
+      "ar": "سأسلم الواجب بعد الظهر."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 123
+  },
+  {
+    "id": "practical-124",
+    "source": "builtin",
+    "word": "Look into",
+    "arabic": "يحقق أو يبحث في",
+    "definition": "Investigate a problem or situation.",
+    "example": "We'll look into the issue.",
+    "examples": [
+      {
+        "en": "We'll look into the issue.",
+        "ar": "سنبحث في المشكلة."
+      },
+      {
+        "en": "Can you look into the missing shipment?",
+        "ar": "هل يمكنك التحقيق في أمر الشحنة المفقودة؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "I need to look into the extra charges.",
+      "ar": "أحتاج إلى التحقق من الرسوم الإضافية."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 124
+  },
+  {
+    "id": "practical-125",
+    "source": "builtin",
+    "word": "Go over",
+    "arabic": "يراجع بالتفصيل",
+    "definition": "Review something carefully.",
+    "example": "Let's go over the instructions together.",
+    "examples": [
+      {
+        "en": "Let's go over the instructions together.",
+        "ar": "لنراجع التعليمات معًا."
+      },
+      {
+        "en": "Can we go over the budget again?",
+        "ar": "هل يمكننا مراجعة الميزانية مرة أخرى؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "I'll go over the report before sending it.",
+      "ar": "سأراجع التقرير قبل إرساله."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 125
+  },
+  {
+    "id": "practical-126",
+    "source": "builtin",
+    "word": "Hand over",
+    "arabic": "يسلم مسؤولية أو شيئًا",
+    "definition": "Transfer control or possession to another person.",
+    "example": "Please hand over the keys to security.",
+    "examples": [
+      {
+        "en": "Please hand over the keys to security.",
+        "ar": "يرجى تسليم المفاتيح للأمن."
+      },
+      {
+        "en": "I'll hand over my duties on Friday.",
+        "ar": "سأسلم مهامي يوم الجمعة."
+      }
+    ],
+    "reviewExample": {
+      "en": "We need to hand over the project next week.",
+      "ar": "نحتاج إلى تسليم المشروع الأسبوع المقبل."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 126
+  },
+  {
+    "id": "practical-127",
+    "source": "builtin",
+    "word": "Get done",
+    "arabic": "ينتهي من شيء",
+    "definition": "Complete a task.",
+    "example": "I have a lot to get done today.",
+    "examples": [
+      {
+        "en": "I have a lot to get done today.",
+        "ar": "لدي الكثير لإنجازه اليوم."
+      },
+      {
+        "en": "What do we need to get done first?",
+        "ar": "ما الذي نحتاج إلى إنجازه أولًا؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "How much can we get done before lunch?",
+      "ar": "كم يمكننا أن ننجز قبل الغداء؟"
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B1",
+    "curriculumRank": 127
+  },
+  {
+    "id": "practical-129",
+    "source": "builtin",
+    "word": "On track",
+    "arabic": "يسير وفق الخطة",
+    "definition": "Progressing as planned.",
+    "example": "The project is still on track.",
+    "examples": [
+      {
+        "en": "The project is still on track.",
+        "ar": "لا يزال المشروع يسير وفق الخطة."
+      },
+      {
+        "en": "Let's check that we're on track.",
+        "ar": "لنتأكد من أننا نسير وفق الخطة."
+      }
+    ],
+    "reviewExample": {
+      "en": "Regular meetings help us stay on track.",
+      "ar": "تساعدنا الاجتماعات المنتظمة على الالتزام بالخطة."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B2",
+    "curriculumRank": 129
+  },
+  {
+    "id": "practical-130",
+    "source": "builtin",
+    "word": "Fall behind",
+    "arabic": "يتأخر عن الموعد أو المستوى",
+    "definition": "Fail to keep up with work or progress.",
+    "example": "Don't fall behind on your tasks.",
+    "examples": [
+      {
+        "en": "Don't fall behind on your tasks.",
+        "ar": "لا تتأخر في إنجاز مهامك."
+      },
+      {
+        "en": "We might fall behind if the delivery is late.",
+        "ar": "قد نتأخر عن الخطة إذا تأخرت الشحنة."
+      }
+    ],
+    "reviewExample": {
+      "en": "It's easy to fall behind during a busy week.",
+      "ar": "من السهل التأخر خلال أسبوع مزدحم."
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B2",
+    "curriculumRank": 130
+  },
+  {
+    "id": "practical-131",
+    "source": "builtin",
+    "word": "Work on",
+    "arabic": "يعمل على",
+    "definition": "Spend time developing or improving something.",
+    "example": "I'm going to work on the report.",
+    "examples": [
+      {
+        "en": "I'm going to work on the report.",
+        "ar": "سأعمل على التقرير."
+      },
+      {
+        "en": "We need to work on our communication.",
+        "ar": "نحتاج إلى العمل على تحسين تواصلنا."
+      }
+    ],
+    "reviewExample": {
+      "en": "Can you work on the new design?",
+      "ar": "هل يمكنك العمل على التصميم الجديد؟"
+    },
+    "category": "Workplace",
+    "topic": "Work",
+    "level": "B2",
+    "curriculumRank": 131
+  },
+  {
+    "id": "practical-132",
+    "source": "builtin",
+    "word": "Maybe",
+    "arabic": "ربما",
+    "definition": "Express possibility or uncertainty.",
+    "example": "Maybe we should leave early.",
+    "examples": [
+      {
+        "en": "Maybe we should leave early.",
+        "ar": "ربما ينبغي أن نغادر مبكرًا."
+      },
+      {
+        "en": "Maybe he's at home.",
+        "ar": "ربما يكون في المنزل."
+      }
+    ],
+    "reviewExample": {
+      "en": "Maybe we can meet tomorrow.",
+      "ar": "ربما يمكننا اللقاء غدًا."
+    },
+    "category": "General",
+    "topic": "Opinions",
+    "level": "A2",
+    "curriculumRank": 132
+  },
+  {
+    "id": "practical-133",
+    "source": "builtin",
+    "word": "Probably",
+    "arabic": "على الأرجح",
+    "definition": "Express that something is likely.",
+    "example": "I'll probably take the bus.",
+    "examples": [
+      {
+        "en": "I'll probably take the bus.",
+        "ar": "سأستقل الحافلة على الأرجح."
+      },
+      {
+        "en": "It's probably too late.",
+        "ar": "ربما فات الأوان."
+      }
+    ],
+    "reviewExample": {
+      "en": "She's probably busy right now.",
+      "ar": "إنها مشغولة على الأرجح الآن."
+    },
+    "category": "General",
+    "topic": "Opinions",
+    "level": "A2",
+    "curriculumRank": 133
+  },
+  {
+    "id": "practical-135",
+    "source": "builtin",
+    "word": "To be honest",
+    "arabic": "بصراحة",
+    "definition": "Introduce an honest opinion or admission.",
+    "example": "To be honest, I didn't enjoy the film.",
+    "examples": [
+      {
+        "en": "To be honest, I didn't enjoy the film.",
+        "ar": "بصراحة، لم أستمتع بالفيلم."
+      },
+      {
+        "en": "To be honest, I need more practice.",
+        "ar": "بصراحة، أحتاج إلى مزيد من التدريب."
+      }
+    ],
+    "reviewExample": {
+      "en": "To be honest, the price surprised me.",
+      "ar": "بصراحة، فاجأني السعر."
+    },
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B1",
+    "curriculumRank": 135
+  },
+  {
+    "id": "practical-136",
+    "source": "builtin",
+    "word": "I'm afraid",
+    "arabic": "للأسف أو أخشى أن",
+    "definition": "Introduce bad news or polite disagreement.",
+    "example": "I'm afraid the shop is closed.",
+    "examples": [
+      {
+        "en": "I'm afraid the shop is closed.",
+        "ar": "للأسف المتجر مغلق."
+      },
+      {
+        "en": "I'm afraid I can't attend tomorrow.",
+        "ar": "للأسف لا أستطيع الحضور غدًا."
+      }
+    ],
+    "reviewExample": {
+      "en": "I'm afraid that option isn't available.",
+      "ar": "للأسف ذلك الخيار غير متاح."
+    },
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B1",
+    "curriculumRank": 136
+  },
+  {
+    "id": "practical-137",
+    "source": "builtin",
+    "word": "I don't mind",
+    "arabic": "لا أمانع",
+    "definition": "Show that something is acceptable to you.",
+    "example": "I don't mind waiting a few minutes.",
+    "examples": [
+      {
+        "en": "I don't mind waiting a few minutes.",
+        "ar": "لا أمانع الانتظار بضع دقائق."
+      },
+      {
+        "en": "I don't mind sharing the room.",
+        "ar": "لا أمانع مشاركة الغرفة."
+      }
+    ],
+    "reviewExample": {
+      "en": "I don't mind if we arrive early.",
+      "ar": "لا أمانع الوصول مبكرًا."
+    },
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B1",
+    "curriculumRank": 137
+  },
+  {
+    "id": "practical-140",
+    "source": "builtin",
+    "word": "Be worth it",
+    "arabic": "يستحق العناء",
+    "definition": "Be valuable enough to justify the effort or cost.",
+    "example": "The extra effort will be worth it.",
+    "examples": [
+      {
+        "en": "The extra effort will be worth it.",
+        "ar": "سيستحق الجهد الإضافي العناء."
+      },
+      {
+        "en": "I hope the trip will be worth it.",
+        "ar": "آمل أن تستحق الرحلة العناء."
+      }
+    ],
+    "reviewExample": {
+      "en": "The upgrade may be worth it.",
+      "ar": "قد تستحق الترقية تكلفتها."
+    },
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B2",
+    "curriculumRank": 140
+  },
+  {
+    "id": "practical-141",
+    "source": "builtin",
+    "word": "Make a difference",
+    "arabic": "يحدث فرقًا",
+    "definition": "Have a meaningful effect on a situation.",
+    "example": "Small changes can make a difference.",
+    "examples": [
+      {
+        "en": "Small changes can make a difference.",
+        "ar": "يمكن للتغييرات الصغيرة أن تحدث فرقًا."
+      },
+      {
+        "en": "Your support will make a difference.",
+        "ar": "سيحدث دعمك فرقًا."
+      }
+    ],
+    "reviewExample": {
+      "en": "One extra day could make a difference.",
+      "ar": "قد يحدث يوم إضافي فرقًا."
+    },
+    "category": "General",
+    "topic": "Opinions",
+    "level": "B2",
+    "curriculumRank": 141
+  },
+  {
+    "id": "practical-142",
+    "source": "builtin",
+    "word": "Get tired of",
+    "arabic": "يسأم من",
+    "definition": "Become bored or annoyed with something repeated.",
+    "example": "I get tired of eating the same food.",
+    "examples": [
+      {
+        "en": "I get tired of eating the same food.",
+        "ar": "أسأم من تناول الطعام نفسه."
+      },
+      {
+        "en": "People get tired of long meetings.",
+        "ar": "يسأم الناس من الاجتماعات الطويلة."
+      }
+    ],
+    "reviewExample": {
+      "en": "You'll get tired of doing that every day.",
+      "ar": "ستسأم من فعل ذلك كل يوم."
+    },
+    "category": "General",
+    "topic": "Feelings",
+    "level": "A2",
+    "curriculumRank": 142
+  },
+  {
+    "id": "practical-143",
+    "source": "builtin",
+    "word": "Miss out on",
+    "arabic": "يفوّت فرصة",
+    "definition": "Fail to experience or receive something good.",
+    "example": "I don't want to miss out on the trip.",
+    "examples": [
+      {
+        "en": "I don't want to miss out on the trip.",
+        "ar": "لا أريد تفويت الرحلة."
+      },
+      {
+        "en": "You might miss out on a good offer.",
+        "ar": "قد تفوّت عرضًا جيدًا."
+      }
+    ],
+    "reviewExample": {
+      "en": "Don't miss out on the last chance.",
+      "ar": "لا تفوّت الفرصة الأخيرة."
+    },
+    "category": "General",
+    "topic": "Feelings",
+    "level": "A2",
+    "curriculumRank": 143
+  },
+  {
+    "id": "practical-144",
+    "source": "builtin",
+    "word": "Calm down",
+    "arabic": "يهدأ",
+    "definition": "Become less upset or excited.",
+    "example": "Take a deep breath and calm down.",
+    "examples": [
+      {
+        "en": "Take a deep breath and calm down.",
+        "ar": "خذ نفسًا عميقًا واهدأ."
+      },
+      {
+        "en": "Give him a moment to calm down.",
+        "ar": "امنحه لحظة ليهدأ."
+      }
+    ],
+    "reviewExample": {
+      "en": "Music helps me calm down.",
+      "ar": "تساعدني الموسيقى على الهدوء."
+    },
+    "category": "General",
+    "topic": "Feelings",
+    "level": "B1",
+    "curriculumRank": 144
+  },
+  {
+    "id": "practical-145",
+    "source": "builtin",
+    "word": "Cheer up",
+    "arabic": "يتحسن مزاجه أو يواسي",
+    "definition": "Become happier or make someone happier.",
+    "example": "A walk might help you cheer up.",
+    "examples": [
+      {
+        "en": "A walk might help you cheer up.",
+        "ar": "قد يساعدك المشي على تحسين مزاجك."
+      },
+      {
+        "en": "I told a joke to cheer up my friend.",
+        "ar": "ألقيت نكتة لأحسن مزاج صديقي."
+      }
+    ],
+    "reviewExample": {
+      "en": "Things will improve, so cheer up.",
+      "ar": "ستتحسن الأمور، فلا تحزن."
+    },
+    "category": "General",
+    "topic": "Feelings",
+    "level": "B1",
+    "curriculumRank": 145
+  },
+  {
+    "id": "practical-146",
+    "source": "builtin",
+    "word": "Get used to",
+    "arabic": "يعتاد على",
+    "definition": "Become familiar or comfortable with something.",
+    "example": "It takes time to get used to a new job.",
+    "examples": [
+      {
+        "en": "It takes time to get used to a new job.",
+        "ar": "يستغرق الاعتياد على وظيفة جديدة وقتًا."
+      },
+      {
+        "en": "You'll get used to the weather.",
+        "ar": "ستعتاد على الطقس."
+      }
+    ],
+    "reviewExample": {
+      "en": "I'm trying to get used to waking up early.",
+      "ar": "أحاول الاعتياد على الاستيقاظ مبكرًا."
+    },
+    "category": "General",
+    "topic": "Feelings",
+    "level": "B1",
+    "curriculumRank": 146
+  },
+  {
+    "id": "practical-147",
+    "source": "builtin",
+    "word": "Look up to",
+    "arabic": "يقدّر أو يحترم",
+    "definition": "Admire someone as a role model.",
+    "example": "I look up to my older sister.",
+    "examples": [
+      {
+        "en": "I look up to my older sister.",
+        "ar": "أحترم أختي الكبرى وأقتدي بها."
+      },
+      {
+        "en": "Many students look up to their teacher.",
+        "ar": "يقتدي كثير من الطلاب بمعلمهم."
+      }
+    ],
+    "reviewExample": {
+      "en": "Who do you look up to at work?",
+      "ar": "بمن تقتدي في العمل؟"
+    },
+    "category": "General",
+    "topic": "Feelings",
+    "level": "B1",
+    "curriculumRank": 147
+  },
+  {
+    "id": "practical-151",
+    "source": "builtin",
+    "word": "Stand up for",
+    "arabic": "يدافع عن",
+    "definition": "Support someone or something against unfair treatment.",
+    "example": "You should stand up for yourself.",
+    "examples": [
+      {
+        "en": "You should stand up for yourself.",
+        "ar": "ينبغي أن تدافع عن نفسك."
+      },
+      {
+        "en": "He tries to stand up for his colleagues.",
+        "ar": "يحاول الدفاع عن زملائه."
+      }
+    ],
+    "reviewExample": {
+      "en": "We must stand up for what is right.",
+      "ar": "علينا الدفاع عما هو صواب."
+    },
+    "category": "General",
+    "topic": "Feelings",
+    "level": "B2",
+    "curriculumRank": 151
+  },
+  {
+    "id": "practical-152",
+    "source": "builtin",
+    "word": "Turn on",
+    "arabic": "يشغّل",
+    "definition": "Start a device or light.",
+    "example": "Please turn on the light.",
+    "examples": [
+      {
+        "en": "Please turn on the light.",
+        "ar": "شغّل الضوء من فضلك."
+      },
+      {
+        "en": "Could you turn on the heater?",
+        "ar": "هل يمكنك تشغيل المدفأة؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "Don't turn on the TV yet.",
+      "ar": "لا تشغّل التلفاز بعد."
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "A2",
+    "curriculumRank": 152
+  },
+  {
+    "id": "practical-153",
+    "source": "builtin",
+    "word": "Turn off",
+    "arabic": "يطفئ",
+    "definition": "Stop a device or light.",
+    "example": "Turn off the air conditioner before leaving.",
+    "examples": [
+      {
+        "en": "Turn off the air conditioner before leaving.",
+        "ar": "أطفئ المكيف قبل المغادرة."
+      },
+      {
+        "en": "Please turn off your phone.",
+        "ar": "أطفئ هاتفك من فضلك."
+      }
+    ],
+    "reviewExample": {
+      "en": "I forgot to turn off the oven.",
+      "ar": "نسيت إطفاء الفرن."
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "A2",
+    "curriculumRank": 153
+  },
+  {
+    "id": "practical-154",
+    "source": "builtin",
+    "word": "Try on",
+    "arabic": "يجرّب ارتداء",
+    "definition": "Put on clothing to check the fit.",
+    "example": "Can I try on this jacket?",
+    "examples": [
+      {
+        "en": "Can I try on this jacket?",
+        "ar": "هل يمكنني تجربة ارتداء هذه السترة؟"
+      },
+      {
+        "en": "She wants to try on the shoes.",
+        "ar": "تريد تجربة ارتداء الحذاء."
+      }
+    ],
+    "reviewExample": {
+      "en": "Where can I try on these trousers?",
+      "ar": "أين يمكنني تجربة ارتداء هذا البنطال؟"
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "A2",
+    "curriculumRank": 154
+  },
+  {
+    "id": "practical-155",
+    "source": "builtin",
+    "word": "Look around",
+    "arabic": "يتجول أو يلقي نظرة",
+    "definition": "Explore a place by looking at it.",
+    "example": "Let's look around the market.",
+    "examples": [
+      {
+        "en": "Let's look around the market.",
+        "ar": "لنتجول في السوق."
+      },
+      {
+        "en": "You can look around before buying.",
+        "ar": "يمكنك إلقاء نظرة قبل الشراء."
+      }
+    ],
+    "reviewExample": {
+      "en": "I'd like to look around the museum.",
+      "ar": "أود التجول في المتحف."
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "A2",
+    "curriculumRank": 155
+  },
+  {
+    "id": "practical-156",
+    "source": "builtin",
+    "word": "Check out",
+    "arabic": "يلقي نظرة على أو يغادر الفندق",
+    "definition": "Examine something of interest or leave accommodation.",
+    "example": "You should check out this restaurant.",
+    "examples": [
+      {
+        "en": "You should check out this restaurant.",
+        "ar": "ينبغي أن تجرب هذا المطعم."
+      },
+      {
+        "en": "We need to check out by noon.",
+        "ar": "علينا تسجيل المغادرة بحلول الظهر."
+      }
+    ],
+    "reviewExample": {
+      "en": "Let's check out the new shop.",
+      "ar": "لنلقِ نظرة على المتجر الجديد."
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 156
+  },
+  {
+    "id": "practical-157",
+    "source": "builtin",
+    "word": "Watch out",
+    "arabic": "انتبه أو احذر",
+    "definition": "Warn someone about a danger.",
+    "example": "Watch out for the wet floor.",
+    "examples": [
+      {
+        "en": "Watch out for the wet floor.",
+        "ar": "احذر الأرضية المبللة."
+      },
+      {
+        "en": "Watch out, there's a car coming.",
+        "ar": "انتبه، هناك سيارة قادمة."
+      }
+    ],
+    "reviewExample": {
+      "en": "Watch out for the sharp edge.",
+      "ar": "احذر الحافة الحادة."
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 157
+  },
+  {
+    "id": "practical-158",
+    "source": "builtin",
+    "word": "Look up",
+    "arabic": "يبحث عن معلومة",
+    "definition": "Search for specific information.",
+    "example": "I'll look up the bus schedule.",
+    "examples": [
+      {
+        "en": "I'll look up the bus schedule.",
+        "ar": "سأبحث عن جدول الحافلات."
+      },
+      {
+        "en": "You can look up unfamiliar words.",
+        "ar": "يمكنك البحث عن الكلمات غير المألوفة."
+      }
+    ],
+    "reviewExample": {
+      "en": "Could you look up the address?",
+      "ar": "هل يمكنك البحث عن العنوان؟"
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 158
+  },
+  {
+    "id": "practical-159",
+    "source": "builtin",
+    "word": "Get together",
+    "arabic": "يجتمع",
+    "definition": "Meet other people socially.",
+    "example": "Let's get together on Friday.",
+    "examples": [
+      {
+        "en": "Let's get together on Friday.",
+        "ar": "لنجتمع يوم الجمعة."
+      },
+      {
+        "en": "We often get together after work.",
+        "ar": "غالبًا ما نجتمع بعد العمل."
+      }
+    ],
+    "reviewExample": {
+      "en": "Can we get together next week?",
+      "ar": "هل يمكننا الاجتماع الأسبوع المقبل؟"
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 159
+  },
+  {
+    "id": "practical-160",
+    "source": "builtin",
+    "word": "Get by",
+    "arabic": "يدبّر أموره بإمكانات محدودة",
+    "definition": "Manage with the resources or skills you have.",
+    "example": "I can get by with a little English.",
+    "examples": [
+      {
+        "en": "I can get by with a little English.",
+        "ar": "أستطيع تدبير أموري بقليل من الإنجليزية."
+      },
+      {
+        "en": "They manage to get by on a small budget.",
+        "ar": "يتمكنون من تدبير أمورهم بميزانية صغيرة."
+      }
+    ],
+    "reviewExample": {
+      "en": "We'll get by until payday.",
+      "ar": "سندبر أمورنا حتى موعد الراتب."
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B1",
+    "curriculumRank": 160
+  },
+  {
+    "id": "practical-161",
+    "source": "builtin",
+    "word": "Cut down on",
+    "arabic": "يقلل من",
+    "definition": "Reduce the amount of something.",
+    "example": "I'm trying to cut down on sugar.",
+    "examples": [
+      {
+        "en": "I'm trying to cut down on sugar.",
+        "ar": "أحاول تقليل تناول السكر."
+      },
+      {
+        "en": "We need to cut down on unnecessary spending.",
+        "ar": "نحتاج إلى تقليل الإنفاق غير الضروري."
+      }
+    ],
+    "reviewExample": {
+      "en": "She wants to cut down on screen time.",
+      "ar": "تريد تقليل الوقت أمام الشاشات."
+    },
+    "category": "General",
+    "topic": "Daily life",
+    "level": "B2",
+    "curriculumRank": 161
+  },
+  {
+    "id": "practical-162",
+    "source": "builtin",
+    "word": "Be careful",
+    "arabic": "احذر أو كن حذرًا",
+    "definition": "Pay attention to avoid harm or mistakes.",
+    "example": "Be careful with that glass.",
+    "examples": [
+      {
+        "en": "Be careful with that glass.",
+        "ar": "كن حذرًا مع ذلك الزجاج."
+      },
+      {
+        "en": "Please be careful when you cross the road.",
+        "ar": "انتبه عند عبور الطريق من فضلك."
+      }
+    ],
+    "reviewExample": {
+      "en": "Be careful not to lose your ticket.",
+      "ar": "احذر أن تفقد تذكرتك."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "A2",
+    "curriculumRank": 162
+  },
+  {
+    "id": "practical-163",
+    "source": "builtin",
+    "word": "Go through",
+    "arabic": "يمرّ بتجربة أو يراجع",
+    "definition": "Experience a situation or examine items in order.",
+    "example": "We need to go through the documents.",
+    "examples": [
+      {
+        "en": "We need to go through the documents.",
+        "ar": "نحتاج إلى مراجعة المستندات."
+      },
+      {
+        "en": "Many people go through difficult times.",
+        "ar": "يمر كثير من الناس بأوقات صعبة."
+      }
+    ],
+    "reviewExample": {
+      "en": "Let's go through the steps again.",
+      "ar": "لنراجع الخطوات مرة أخرى."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B1",
+    "curriculumRank": 163
+  },
+  {
+    "id": "practical-164",
+    "source": "builtin",
+    "word": "Turn out",
+    "arabic": "يتبين أو يكون الناتج",
+    "definition": "End up in a particular way.",
+    "example": "Things may turn out better than expected.",
+    "examples": [
+      {
+        "en": "Things may turn out better than expected.",
+        "ar": "قد تسير الأمور أفضل من المتوقع."
+      },
+      {
+        "en": "I hope the cake will turn out well.",
+        "ar": "آمل أن تنجح الكعكة."
+      }
+    ],
+    "reviewExample": {
+      "en": "The plan could turn out to be cheaper.",
+      "ar": "قد يتبين أن الخطة أقل تكلفة."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B1",
+    "curriculumRank": 164
+  },
+  {
+    "id": "practical-165",
+    "source": "builtin",
+    "word": "End up",
+    "arabic": "ينتهي به المطاف",
+    "definition": "Finally be in a particular situation.",
+    "example": "We might end up staying another night.",
+    "examples": [
+      {
+        "en": "We might end up staying another night.",
+        "ar": "قد ينتهي بنا الأمر بالبقاء ليلة أخرى."
+      },
+      {
+        "en": "Don't end up paying more than you planned.",
+        "ar": "لا ينتهي بك الأمر إلى دفع أكثر مما خططت له."
+      }
+    ],
+    "reviewExample": {
+      "en": "They could end up missing the flight.",
+      "ar": "قد ينتهي بهم الأمر إلى تفويت الرحلة."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B1",
+    "curriculumRank": 165
+  },
+  {
+    "id": "practical-166",
+    "source": "builtin",
+    "word": "Give up",
+    "arabic": "يستسلم أو يتخلى عن",
+    "definition": "Stop trying or stop a habit.",
+    "example": "Don't give up after one mistake.",
+    "examples": [
+      {
+        "en": "Don't give up after one mistake.",
+        "ar": "لا تستسلم بعد خطأ واحد."
+      },
+      {
+        "en": "He wants to give up smoking.",
+        "ar": "يريد الإقلاع عن التدخين."
+      }
+    ],
+    "reviewExample": {
+      "en": "It's too early to give up.",
+      "ar": "من المبكر جدًا الاستسلام."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B1",
+    "curriculumRank": 166
+  },
+  {
+    "id": "practical-167",
+    "source": "builtin",
+    "word": "Back up",
+    "arabic": "يدعم أو ينسخ احتياطيًا",
+    "definition": "Support a claim or make a copy of data.",
+    "example": "Can you back up your claim with evidence?",
+    "examples": [
+      {
+        "en": "Can you back up your claim with evidence?",
+        "ar": "هل يمكنك دعم ادعائك بالأدلة؟"
+      },
+      {
+        "en": "Remember to back up your files.",
+        "ar": "تذكر نسخ ملفاتك احتياطيًا."
+      }
+    ],
+    "reviewExample": {
+      "en": "We need data to back up this decision.",
+      "ar": "نحتاج إلى بيانات لدعم هذا القرار."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 167
+  },
+  {
+    "id": "practical-168",
+    "source": "builtin",
+    "word": "Bring about",
+    "arabic": "يتسبب في أو يُحدث",
+    "definition": "Cause something to happen.",
+    "example": "Better communication can bring about change.",
+    "examples": [
+      {
+        "en": "Better communication can bring about change.",
+        "ar": "يمكن للتواصل الأفضل إحداث تغيير."
+      },
+      {
+        "en": "The new process may bring about improvements.",
+        "ar": "قد تُحدث العملية الجديدة تحسينات."
+      }
+    ],
+    "reviewExample": {
+      "en": "A small mistake can bring about a delay.",
+      "ar": "قد يتسبب خطأ صغير في تأخير."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 168
+  },
+  {
+    "id": "practical-169",
+    "source": "builtin",
+    "word": "Break the habit",
+    "arabic": "يتخلص من عادة",
+    "definition": "Stop repeating an unwanted behavior.",
+    "example": "It takes time to break the habit.",
+    "examples": [
+      {
+        "en": "It takes time to break the habit.",
+        "ar": "يستغرق التخلص من العادة وقتًا."
+      },
+      {
+        "en": "I'm trying to break the habit of checking my phone.",
+        "ar": "أحاول التخلص من عادة تفقد هاتفي."
+      }
+    ],
+    "reviewExample": {
+      "en": "A new routine can help you break the habit.",
+      "ar": "قد يساعدك روتين جديد على التخلص من العادة."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 169
+  },
+  {
+    "id": "practical-170",
+    "source": "builtin",
+    "word": "Make things worse",
+    "arabic": "يزيد الأمور سوءًا",
+    "definition": "Cause a difficult situation to become more difficult.",
+    "example": "Arguing will only make things worse.",
+    "examples": [
+      {
+        "en": "Arguing will only make things worse.",
+        "ar": "لن يؤدي الجدال إلا إلى زيادة الأمور سوءًا."
+      },
+      {
+        "en": "Don't make things worse by ignoring the problem.",
+        "ar": "لا تزد الأمور سوءًا بتجاهل المشكلة."
+      }
+    ],
+    "reviewExample": {
+      "en": "A rushed decision could make things worse.",
+      "ar": "قد يزيد القرار المتسرع الأمور سوءًا."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 170
+  },
+  {
+    "id": "practical-171",
+    "source": "builtin",
+    "word": "Turn down",
+    "arabic": "يرفض أو يخفض",
+    "definition": "Reject an offer or reduce volume or heat.",
+    "example": "I had to turn down the job offer.",
+    "examples": [
+      {
+        "en": "I had to turn down the job offer.",
+        "ar": "اضطررت إلى رفض عرض العمل."
+      },
+      {
+        "en": "Could you turn down the volume?",
+        "ar": "هل يمكنك خفض مستوى الصوت؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "She may turn down the invitation.",
+      "ar": "قد ترفض الدعوة."
+    },
+    "category": "General",
+    "topic": "Problems",
+    "level": "B2",
+    "curriculumRank": 171
+  },
+  {
+    "id": "practical-172",
+    "source": "builtin",
+    "word": "Be ready",
+    "arabic": "يكون مستعدًا",
+    "definition": "Be prepared for an event or action.",
+    "example": "We'll be ready in five minutes.",
+    "examples": [
+      {
+        "en": "We'll be ready in five minutes.",
+        "ar": "سنكون مستعدين خلال خمس دقائق."
+      },
+      {
+        "en": "Please be ready by seven.",
+        "ar": "يرجى أن تكون مستعدًا بحلول السابعة."
+      }
+    ],
+    "reviewExample": {
+      "en": "I want to be ready for the interview.",
+      "ar": "أريد أن أكون مستعدًا للمقابلة."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "A2",
+    "curriculumRank": 172
+  },
+  {
+    "id": "practical-173",
+    "source": "builtin",
+    "word": "Set aside",
+    "arabic": "يخصص أو يدخر",
+    "definition": "Reserve something for a particular purpose.",
+    "example": "I set aside money for emergencies.",
+    "examples": [
+      {
+        "en": "I set aside money for emergencies.",
+        "ar": "أخصص مالًا للطوارئ."
+      },
+      {
+        "en": "Try to set aside time for reading.",
+        "ar": "حاول تخصيص وقت للقراءة."
+      }
+    ],
+    "reviewExample": {
+      "en": "We need to set aside a room for guests.",
+      "ar": "نحتاج إلى تخصيص غرفة للضيوف."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 173
+  },
+  {
+    "id": "practical-174",
+    "source": "builtin",
+    "word": "Plan ahead",
+    "arabic": "يخطط مقدمًا",
+    "definition": "Prepare for the future before it arrives.",
+    "example": "It's cheaper if you plan ahead.",
+    "examples": [
+      {
+        "en": "It's cheaper if you plan ahead.",
+        "ar": "التكلفة أقل إذا خططت مقدمًا."
+      },
+      {
+        "en": "We need to plan ahead for the busy season.",
+        "ar": "نحتاج إلى التخطيط مسبقًا للموسم المزدحم."
+      }
+    ],
+    "reviewExample": {
+      "en": "Try to plan ahead when traveling.",
+      "ar": "حاول التخطيط مقدمًا عند السفر."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 174
+  },
+  {
+    "id": "practical-175",
+    "source": "builtin",
+    "word": "Take turns",
+    "arabic": "يتناوب",
+    "definition": "Alternate between people doing something.",
+    "example": "We can take turns driving.",
+    "examples": [
+      {
+        "en": "We can take turns driving.",
+        "ar": "يمكننا التناوب على القيادة."
+      },
+      {
+        "en": "The students take turns reading aloud.",
+        "ar": "يتناوب الطلاب على القراءة بصوت مرتفع."
+      }
+    ],
+    "reviewExample": {
+      "en": "Let's take turns using the computer.",
+      "ar": "لنتناوب على استخدام الحاسوب."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 175
+  },
+  {
+    "id": "practical-176",
+    "source": "builtin",
+    "word": "Get started",
+    "arabic": "يبدأ",
+    "definition": "Begin doing a task or activity.",
+    "example": "Let's get started before it gets late.",
+    "examples": [
+      {
+        "en": "Let's get started before it gets late.",
+        "ar": "لنبدأ قبل أن يتأخر الوقت."
+      },
+      {
+        "en": "What do I need to get started?",
+        "ar": "ماذا أحتاج للبدء؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "We can get started as soon as everyone arrives.",
+      "ar": "يمكننا البدء بمجرد وصول الجميع."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 176
+  },
+  {
+    "id": "practical-177",
+    "source": "builtin",
+    "word": "Keep going",
+    "arabic": "يواصل",
+    "definition": "Continue despite difficulty or interruption.",
+    "example": "Keep going, you're almost there.",
+    "examples": [
+      {
+        "en": "Keep going, you're almost there.",
+        "ar": "واصل، لقد أوشكت على الوصول."
+      },
+      {
+        "en": "We need to keep going until the task is done.",
+        "ar": "علينا المواصلة حتى تنتهي المهمة."
+      }
+    ],
+    "reviewExample": {
+      "en": "I'll keep going even if progress is slow.",
+      "ar": "سأواصل حتى لو كان التقدم بطيئًا."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B1",
+    "curriculumRank": 177
+  },
+  {
+    "id": "practical-178",
+    "source": "builtin",
+    "word": "Stay on top of",
+    "arabic": "يبقى مطلعًا ومسيطرًا على",
+    "definition": "Keep something under control by monitoring it.",
+    "example": "I use a list to stay on top of my tasks.",
+    "examples": [
+      {
+        "en": "I use a list to stay on top of my tasks.",
+        "ar": "أستخدم قائمة لمتابعة مهامي والسيطرة عليها."
+      },
+      {
+        "en": "How do you stay on top of deadlines?",
+        "ar": "كيف تتابع المواعيد النهائية؟"
+      }
+    ],
+    "reviewExample": {
+      "en": "We need to stay on top of maintenance requests.",
+      "ar": "علينا متابعة طلبات الصيانة باستمرار."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B2",
+    "curriculumRank": 178
+  },
+  {
+    "id": "practical-179",
+    "source": "builtin",
+    "word": "Take advantage of",
+    "arabic": "يستفيد من",
+    "definition": "Make use of an opportunity.",
+    "example": "Let's take advantage of the good weather.",
+    "examples": [
+      {
+        "en": "Let's take advantage of the good weather.",
+        "ar": "لنستفد من الطقس الجيد."
+      },
+      {
+        "en": "You can take advantage of the discount.",
+        "ar": "يمكنك الاستفادة من الخصم."
+      }
+    ],
+    "reviewExample": {
+      "en": "Try to take advantage of free training.",
+      "ar": "حاول الاستفادة من التدريب المجاني."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B2",
+    "curriculumRank": 179
+  },
+  {
+    "id": "practical-180",
+    "source": "builtin",
+    "word": "In advance",
+    "arabic": "مسبقًا",
+    "definition": "Before a planned event or time.",
+    "example": "Please pay in advance.",
+    "examples": [
+      {
+        "en": "Please pay in advance.",
+        "ar": "يرجى الدفع مسبقًا."
+      },
+      {
+        "en": "Book your tickets in advance.",
+        "ar": "احجز تذاكرك مسبقًا."
+      }
+    ],
+    "reviewExample": {
+      "en": "Let us know in advance if you can't come.",
+      "ar": "أخبرنا مسبقًا إذا لم تستطع الحضور."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B2",
+    "curriculumRank": 180
+  },
+  {
+    "id": "practical-181",
+    "source": "builtin",
+    "word": "At short notice",
+    "arabic": "في مهلة قصيرة",
+    "definition": "With little time to prepare.",
+    "example": "They changed the schedule at short notice.",
+    "examples": [
+      {
+        "en": "They changed the schedule at short notice.",
+        "ar": "غيروا الجدول في مهلة قصيرة."
+      },
+      {
+        "en": "I can't travel at short notice.",
+        "ar": "لا أستطيع السفر بمهلة قصيرة كهذه."
+      }
+    ],
+    "reviewExample": {
+      "en": "Thanks for helping at short notice.",
+      "ar": "شكرًا لمساعدتك رغم قصر المهلة."
+    },
+    "category": "General",
+    "topic": "Planning",
+    "level": "B2",
+    "curriculumRank": 181
   }
 ]
